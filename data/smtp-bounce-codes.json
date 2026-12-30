@@ -1,0 +1,1525 @@
+[
+  {
+    "code": "421",
+    "enhanced": "4.7.0",
+    "also": [],
+    "kind": "soft",
+    "action": "retry",
+    "url": "https://mailvetted.com/bounce-codes/421-4-7-0",
+    "provider_messages": [
+      {
+        "provider": "Yahoo / AOL",
+        "message": "421 4.7.0 [TSS04] Messages from 203.0.113.10 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see https://postmaster.yahooinc.com/error-codes"
+      },
+      {
+        "provider": "Yahoo / AOL (kalıcı erteleme)",
+        "message": "421 4.7.0 [TSS09] All messages from 203.0.113.10 will be permanently deferred; Retrying will NOT succeed. See https://postmaster.yahooinc.com/error-codes"
+      },
+      {
+        "provider": "Gmail",
+        "message": "421-4.7.0 Try again later, closing connection."
+      }
+    ],
+    "en": {
+      "title": "421 4.7.0: Temporary deferral (Yahoo TSS04, TSS09)",
+      "summary": "421 4.7.0 means the receiving server isn't accepting your mail for now. What Yahoo's TSS04 and TSS09 codes mean, and which one clears and which doesn't.",
+      "meaning": [
+        "421 means \"I can't serve you right now, closing the connection\"; 4.7.0 says the reason is security or policy. The code is temporary: your server keeps the message and retries later.",
+        "It's most common at Yahoo and AOL. [TSS04] means a deferral because of unexpected volume or user complaints; slow down and fix the cause and it clears. [TSS09] is different: the code is still 421, but the text clearly says \"retrying will not succeed\". Your IP is blocked at Yahoo because of a serious reputation problem.",
+        "Gmail's \"Try again later, closing connection\" is usually a momentary load or per-connection limit; retrying a little later is enough."
+      ],
+      "what_to_do": "Don't delete the addresses. With TSS04, slow down; with TSS09, stop retrying and ask for help through Yahoo Sender Hub.",
+      "causes": [
+        "A high complaint (spam button) rate from Yahoo users.",
+        "A lot of mail at once: a new IP, or a big campaign after a long break.",
+        "Sending to Yahoo addresses that don't exist.",
+        "Missing SPF/DKIM/DMARC (Yahoo has required them from bulk senders since 2024).",
+        "Too many connections opened at the same time."
+      ],
+      "fix": [
+        {
+          "step": "Slow down to Yahoo",
+          "detail": "Reduce your connections and per-minute sending; TSS04 usually eases within a few hours."
+        },
+        {
+          "step": "Join the complaint feedback loop",
+          "detail": "Yahoo's Complaint Feedback Loop (CFL) tells you who marked your mail as spam; remove them from your list."
+        },
+        {
+          "step": "Meet Yahoo's requirements",
+          "detail": "SPF, DKIM and DMARC should all pass; add one-click unsubscribe."
+        },
+        {
+          "step": "Ask for help on TSS09",
+          "detail": "Retrying won't work. Once you've fixed the cause, request a review through Yahoo Sender Hub."
+        }
+      ]
+    },
+    "tr": {
+      "title": "421 4.7.0: Geçici erteleme (Yahoo TSS04, TSS09)",
+      "summary": "421 4.7.0, alıcı sunucunun maillerinizi şimdilik kabul etmediğini söyler. Yahoo'nun TSS04 ve TSS09 kodları ne demek, hangisi geçer, hangisi geçmez?",
+      "meaning": [
+        "421, \"şu an hizmet veremiyorum, bağlantıyı kapatıyorum\" demektir; 4.7.0 de sebebin güvenlik ya da politika olduğunu söyler. Kod geçicidir: sunucunuz maili tutar ve sonra tekrar dener.",
+        "En sık Yahoo ve AOL'da görülür. [TSS04] beklenmedik hacim ya da kullanıcı şikâyetleri yüzünden erteleme demektir; gönderiminizi yavaşlatıp düzeltirseniz geçer. [TSS09] ise farklıdır: kod hâlâ 421 olsa da metin açıkça \"tekrar denemek işe yaramaz\" der. IP'niz ciddi bir itibar sorunu yüzünden Yahoo'da engellenmiştir.",
+        "Gmail'in \"Try again later, closing connection\" metni ise genellikle anlık bir yoğunluk ya da bağlantı başına sınırdır; kısa süre sonra tekrar deneme yeterlidir."
+      ],
+      "what_to_do": "Adresleri silmeyin. TSS04'te gönderimi yavaşlatın; TSS09'da tekrar denemeyi bırakın ve Yahoo Sender Hub'dan destek isteyin.",
+      "causes": [
+        "Yahoo kullanıcılarından yüksek şikâyet (spam düğmesi) oranı.",
+        "Bir anda çok mail: yeni IP ya da uzun aradan sonra büyük kampanya.",
+        "Var olmayan Yahoo adreslerine gönderim.",
+        "SPF/DKIM/DMARC eksikliği (Yahoo da 2024'ten beri toplu göndericilerden istiyor).",
+        "Aynı anda açılan çok fazla bağlantı."
+      ],
+      "fix": [
+        {
+          "step": "Yahoo'ya giden hızı düşürün",
+          "detail": "Bağlantı sayısını ve dakikalık gönderimi azaltın; TSS04 genelde birkaç saatte azalır."
+        },
+        {
+          "step": "Şikâyet geri bildirimine katılın",
+          "detail": "Yahoo Complaint Feedback Loop (CFL) spam diye işaretleyenleri size bildirir; onları listeden çıkarın."
+        },
+        {
+          "step": "Yahoo'nun kurallarını karşılayın",
+          "detail": "SPF, DKIM ve DMARC'ın üçü de geçmeli; tek tıkla abonelikten çıkış ekleyin."
+        },
+        {
+          "step": "TSS09'da destek isteyin",
+          "detail": "Tekrar denemek işe yaramaz. Sebebi giderdikten sonra Yahoo Sender Hub'dan inceleme talep edin."
+        }
+      ]
+    }
+  },
+  {
+    "code": "421",
+    "enhanced": "4.7.28",
+    "also": [],
+    "kind": "soft",
+    "action": "retry",
+    "url": "https://mailvetted.com/bounce-codes/421-4-7-28",
+    "provider_messages": [
+      {
+        "provider": "Gmail",
+        "message": "421-4.7.28 [203.0.113.10] Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. For more information, go to https://support.google.com/mail/?p=UnsolicitedRateLimitError"
+      }
+    ],
+    "en": {
+      "title": "421 4.7.28: Gmail temporarily rate-limited your IP for spam",
+      "summary": "421 4.7.28 means Gmail saw an unusual rate of unwanted mail from your IP and temporarily rate-limited your sending. Why it happens, how long it lasts, and how to recover.",
+      "meaning": [
+        "Gmail noticed an unusual rise in unwanted mail (marked as spam or caught by its filters) coming from your IP address and temporarily slowed down mail from it. The code starts with 4: it isn't a permanent rejection; your server keeps the message in its queue and retries.",
+        "But it's a warning light. If the cause continues, Gmail extends the limit, messages are delayed for hours, and eventually you get a permanent 5.7.1 rejection or the spam folder.",
+        "Gmail asks you to keep your spam complaint rate below 0.3%, ideally below 0.1%. Google Postmaster Tools shows this rate daily."
+      ],
+      "what_to_do": "Don't delete the addresses. Lower your sending rate and find the source of the complaints; your server will retry the waiting messages.",
+      "causes": [
+        "A sudden send to a list that hasn't been mailed in a long time or was collected without consent.",
+        "Unsubscribing is hard, so recipients hit the \"spam\" button.",
+        "High volume from a new IP without warming it up.",
+        "A compromised account or form sending spam from your IP.",
+        "Another sender sharing the same IP (shared IP)."
+      ],
+      "fix": [
+        {
+          "step": "Slow down",
+          "detail": "Reduce your hourly sending to Gmail; queued messages will still go out, just later."
+        },
+        {
+          "step": "Check Postmaster Tools",
+          "detail": "Look at your spam rate and domain and IP reputation; on which day did the rise start?"
+        },
+        {
+          "step": "Drop unengaged recipients",
+          "detail": "Stop mailing people who haven't opened anything in six months, and verify your list."
+        },
+        {
+          "step": "Make leaving easy",
+          "detail": "Add a one-click unsubscribe (List-Unsubscribe) header so people hit \"unsubscribe\" instead of \"spam\"."
+        },
+        {
+          "step": "Complete authentication",
+          "detail": "SPF, DKIM and DMARC should all pass; check Gmail's bulk sender rules."
+        }
+      ]
+    },
+    "tr": {
+      "title": "421 4.7.28: Gmail spam yüzünden IP'nizi yavaşlattı",
+      "summary": "421 4.7.28, Gmail'in IP'nizden gelen maillerde olağandışı spam oranı gördüğü için gönderiminizi geçici olarak sınırladığını söyler. Neden olur, ne kadar sürer, nasıl düzelir?",
+      "meaning": [
+        "Gmail IP adresinizden gelen maillerde alıcıların istemediği (spam olarak işaretlenen ya da spam filtresine takılan) maillerin olağandışı arttığını gördü ve bu IP'den gelen maili geçici olarak yavaşlattı. Kod 4 ile başlar: kalıcı ret değildir, sunucunuz maili kuyrukta tutup tekrar dener.",
+        "Ama bu bir uyarı ışığıdır. Sebep sürerse Gmail yavaşlatmayı uzatır, mailler saatlerce gecikir ve sonunda 5.7.1 ile kalıcı ret ya da spam klasörü gelir.",
+        "Gmail spam şikâyet oranını %0,3'ün altında, mümkünse %0,1'in altında tutmanızı ister. Google Postmaster Tools bu oranı günlük gösterir."
+      ],
+      "what_to_do": "Adresleri silmeyin. Gönderim hızını düşürün, şikâyetin kaynağını bulun; sunucunuz bekleyen mailleri tekrar dener.",
+      "causes": [
+        "Uzun süredir mail gönderilmeyen ya da izinsiz toplanmış bir listeye ani gönderim.",
+        "Abonelikten çıkmak zor, alıcılar \"spam\" düğmesine basıyor.",
+        "Yeni bir IP'den ısıtmadan yüksek hacim.",
+        "Ele geçirilmiş bir hesap ya da form sizin IP'nizden spam gönderiyor.",
+        "Aynı IP'yi paylaşan başka bir gönderici (paylaşımlı IP)."
+      ],
+      "fix": [
+        {
+          "step": "Hızı düşürün",
+          "detail": "Gmail'e saatlik gönderimi azaltın; kuyruktaki mailler gecikmeyle de olsa gider."
+        },
+        {
+          "step": "Postmaster Tools'a bakın",
+          "detail": "Spam oranı, alan adı ve IP itibarını görün; artış hangi gün başlamış?"
+        },
+        {
+          "step": "Etkileşimsizleri çıkarın",
+          "detail": "Son 6 ayda hiç açmayan alıcılara göndermeyi durdurun, listeyi doğrulayın."
+        },
+        {
+          "step": "Çıkışı kolaylaştırın",
+          "detail": "Tek tıkla abonelikten çıkış (List-Unsubscribe) başlığı ekleyin; \"spam\" yerine \"çıkış\"a basılsın."
+        },
+        {
+          "step": "Kimlik doğrulamayı tamamlayın",
+          "detail": "SPF, DKIM ve DMARC'ın üçü de geçmeli; Gmail toplu gönderici kurallarını kontrol edin."
+        }
+      ]
+    }
+  },
+  {
+    "code": "451",
+    "enhanced": "4.7.1",
+    "also": [
+      "4.2.0"
+    ],
+    "kind": "soft",
+    "action": "retry",
+    "url": "https://mailvetted.com/bounce-codes/451-4-7-1",
+    "provider_messages": [
+      {
+        "provider": "Postgrey",
+        "message": "450 4.2.0 <name@example.com>: Recipient address rejected: Greylisted, see http://postgrey.schweikert.ch/help/example.com.html"
+      },
+      {
+        "provider": "Mimecast",
+        "message": "451 Internal resource temporarily unavailable"
+      },
+      {
+        "provider": "Diğer sunucular",
+        "message": "451 4.7.1 Greylisting in action, please come back later"
+      }
+    ],
+    "en": {
+      "title": "451 4.7.1: Greylisting, try again shortly",
+      "summary": "451 4.7.1 and 450 4.2.0 \"Greylisted\" mean the receiving server deliberately turned away the first message from an unknown sender and expects a retry. Should you worry?",
+      "meaning": [
+        "Greylisting is an old but still common anti-spam measure. The server rejects the first message from a sender + recipient + IP combination it hasn't seen before with \"try again shortly\". Real mail servers retry a few minutes later and the message is accepted; most spam software never retries.",
+        "So this isn't an error but an expected step. The code starts with 4 and your server retries on its own. The result: the first message is delayed by 5 to 30 minutes, and later messages go through without waiting.",
+        "The same thing happens in email verification: servers that greylist don't answer the first question. A good verification system asks again a few minutes later; if no answer comes in time, the address stays \"unknown\"."
+      ],
+      "what_to_do": "You don't need to do anything; the address is fine. Make sure your server's retry setting is on.",
+      "causes": [
+        "You're mailing this recipient for the first time.",
+        "You're sending from a new IP or a new sending service.",
+        "Your sending service uses a different IP on each attempt, so the server sees you as \"new\" every time.",
+        "The recipient has a security gateway such as Mimecast."
+      ],
+      "fix": [
+        {
+          "step": "Keep retries on",
+          "detail": "If you run your own server, check its queue and retry settings; most have them on by default."
+        },
+        {
+          "step": "Retry from the same IP",
+          "detail": "If retries come from different IPs, greylisting drags on; use the same IP when you can."
+        },
+        {
+          "step": "Plan for time-critical mail",
+          "detail": "For password resets or verification codes, know the first message may be delayed and set code lifetimes accordingly."
+        },
+        {
+          "step": "Treat \"unknown\" patiently",
+          "detail": "Don't delete addresses left unknown because of greylisting; verify them again a bit later."
+        }
+      ]
+    },
+    "tr": {
+      "title": "451 4.7.1: Greylisting (gri liste), birazdan tekrar deneyin",
+      "summary": "451 4.7.1 ve 450 4.2.0 \"Greylisted\", alıcı sunucunun tanımadığı göndericiden gelen ilk maili bilerek geri çevirip tekrar denemesini beklediğini söyler. Endişelenmeli misiniz?",
+      "meaning": [
+        "Greylisting (gri liste) eski ama hâlâ yaygın bir spam önlemidir. Sunucu, daha önce görmediği bir gönderen + alıcı + IP üçlüsünden gelen ilk maili \"birazdan tekrar dene\" diyerek reddeder. Gerçek mail sunucuları birkaç dakika sonra tekrar dener ve mail kabul edilir; spam yazılımlarının çoğu tekrar denemez.",
+        "Yani bu bir hata değil, beklenen bir adımdır. Kod 4 ile başlar ve sunucunuz kendiliğinden tekrar dener. Sonuç: ilk mail 5 ile 30 dakika arası gecikir, sonraki mailler bekletilmeden gider.",
+        "Email doğrulamada da aynı şey olur: gri liste kullanan sunucular ilk soruya cevap vermez. İyi bir doğrulama sistemi birkaç dakika sonra tekrar sorar; kısa sürede sonuç alınamazsa adres \"bilinmiyor\" kalır."
+      ],
+      "what_to_do": "Hiçbir şey yapmanıza gerek yok; adres sağlam. Sunucunuzun tekrar deneme ayarının açık olduğundan emin olun.",
+      "causes": [
+        "Bu alıcıya ilk kez mail gönderiyorsunuz.",
+        "Yeni bir IP'den ya da yeni bir gönderim servisinden gönderiyorsunuz.",
+        "Gönderim servisiniz her denemede farklı IP kullanıyor; sunucu her seferinde \"yeni\" sanıyor.",
+        "Alıcı tarafta Mimecast gibi bir güvenlik ağ geçidi var."
+      ],
+      "fix": [
+        {
+          "step": "Tekrar denemeyi açık tutun",
+          "detail": "Kendi sunucunuz varsa kuyruk ve yeniden deneme ayarlarını kontrol edin; çoğu sunucuda varsayılan olarak açıktır."
+        },
+        {
+          "step": "Aynı IP'den tekrar deneyin",
+          "detail": "Tekrar denemeler farklı IP'lerden geliyorsa gri liste uzar; mümkünse aynı IP'yi kullanın."
+        },
+        {
+          "step": "Zaman açısından kritik mailleri planlayın",
+          "detail": "Şifre sıfırlama, doğrulama kodu gibi maillerde ilk mailin gecikebileceğini bilin; kod süresini buna göre ayarlayın."
+        },
+        {
+          "step": "Doğrulamada \"bilinmiyor\"u sabırla ele alın",
+          "detail": "Gri liste yüzünden bilinmiyor kalan adresleri silmeyin; bir süre sonra tekrar doğrulayın."
+        }
+      ]
+    }
+  },
+  {
+    "code": "451",
+    "enhanced": "4.7.650",
+    "also": [
+      "4.7.500"
+    ],
+    "kind": "soft",
+    "action": "retry",
+    "url": "https://mailvetted.com/bounce-codes/451-4-7-650",
+    "provider_messages": [
+      {
+        "provider": "Outlook.com / Hotmail",
+        "message": "451 4.7.650 The mail server [203.0.113.10] has been temporarily rate limited due to IP reputation. For e-mail delivery information, see https://postmaster.live.com"
+      },
+      {
+        "provider": "Outlook.com (yeni IP)",
+        "message": "451 4.7.500 Server busy. Please try again later from [203.0.113.10]."
+      }
+    ],
+    "en": {
+      "title": "451 4.7.650: Outlook temporary limit due to IP reputation",
+      "summary": "451 4.7.650 means Outlook.com temporarily rate-limited your sending because of your IP's reputation; 4.7.500 is common on new IPs. How to track it with SNDS and recover.",
+      "meaning": [
+        "For mail to Outlook.com, Hotmail and Live recipients, Microsoft didn't find your IP's reputation good enough and temporarily limited your connections. The code starts with 4; your server retries and messages are usually delivered late.",
+        "Microsoft is cautious with new or rarely used IPs. If you suddenly send a lot from an IP with no history, you'll first see \"4.7.500 Server busy\"; if reputation drops, 4.7.650 follows. If things get worse, the next step is a permanent block: 550 5.7.1 with S3150."
+      ],
+      "what_to_do": "Don't delete the addresses. Lower your volume to Microsoft, warm up your IP gradually and track it in SNDS.",
+      "causes": [
+        "The IP is new or hasn't been used for a long time; Microsoft has no history for it.",
+        "A high complaint rate (\"Junk\" button) from Outlook users.",
+        "Lots of mail to Outlook addresses that don't exist (high bounces).",
+        "Spam trap hits.",
+        "A sudden jump in volume."
+      ],
+      "fix": [
+        {
+          "step": "Sign up for Microsoft SNDS",
+          "detail": "See your IP's status at Microsoft (green / yellow / red), complaint rate and trap hits every day."
+        },
+        {
+          "step": "Join JMRP",
+          "detail": "The Junk Mail Reporting Program tells you when an Outlook user clicks \"Junk\"; remove those people from your list."
+        },
+        {
+          "step": "Ramp up gradually",
+          "detail": "On a new IP, start with a small daily volume to Outlook and increase it a little each day."
+        },
+        {
+          "step": "Weed out dead Outlook addresses",
+          "detail": "Non-existent Outlook addresses drag your reputation down fast; verify before sending."
+        }
+      ]
+    },
+    "tr": {
+      "title": "451 4.7.650: Outlook IP itibarı yüzünden geçici sınır",
+      "summary": "451 4.7.650, Outlook.com'un IP'nizin itibarı yüzünden gönderiminizi geçici olarak yavaşlattığını söyler; 4.7.500 de yeni IP'lerde sık görülür. SNDS ile nasıl takip edilir, nasıl düzelir?",
+      "meaning": [
+        "Outlook.com, Hotmail ve Live alıcılarına giden maillerde Microsoft IP'nizin itibarını yeterli bulmadı ve bağlantılarınızı geçici olarak sınırladı. Kod 4 ile başlar; sunucunuz tekrar dener ve mailler çoğunlukla gecikmeyle teslim edilir.",
+        "Microsoft yeni ya da az kullanılmış IP'lere temkinli yaklaşır. Hiç geçmişi olmayan bir IP'den bir anda çok mail gönderirseniz önce \"4.7.500 Server busy\" görürsünüz; itibar düşerse 4.7.650 gelir. Durum kötüleşirse sıradaki adım kalıcı engeldir: 550 5.7.1 ve S3150."
+      ],
+      "what_to_do": "Adresleri silmeyin. Microsoft'a giden hacmi düşürün, IP'nizi yavaş yavaş ısıtın ve SNDS'den takip edin.",
+      "causes": [
+        "IP yeni ya da uzun süre kullanılmamış; Microsoft'ta geçmişi yok.",
+        "Outlook kullanıcılarından şikâyet (\"Junk\" düğmesi) oranı yüksek.",
+        "Var olmayan Outlook adreslerine çok gönderim (yüksek bounce).",
+        "Spam tuzağı vuruşları.",
+        "Ani hacim artışı."
+      ],
+      "fix": [
+        {
+          "step": "Microsoft SNDS'ye kaydolun",
+          "detail": "IP'nizin Microsoft'taki durumunu (yeşil / sarı / kırmızı), şikâyet oranını ve tuzak vuruşlarını günlük görürsünüz."
+        },
+        {
+          "step": "JMRP'ye katılın",
+          "detail": "Junk Mail Reporting Program, Outlook kullanıcısı \"Junk\"e bastığında size haber verir; bu kişileri listeden çıkarın."
+        },
+        {
+          "step": "Hacmi kademeli artırın",
+          "detail": "Yeni IP'de Outlook'a giden günlük gönderimi küçük başlatıp her gün biraz artırın."
+        },
+        {
+          "step": "Ölü Outlook adreslerini ayıklayın",
+          "detail": "Var olmayan Outlook adresleri itibarınızı hızla düşürür; göndermeden önce doğrulayın."
+        }
+      ]
+    }
+  },
+  {
+    "code": "550",
+    "enhanced": "5.1.1",
+    "also": [],
+    "kind": "hard",
+    "action": "remove",
+    "url": "https://mailvetted.com/bounce-codes/550-5-1-1",
+    "provider_messages": [
+      {
+        "provider": "Gmail",
+        "message": "550-5.1.1 The email account that you tried to reach does not exist. Please try double-checking the recipient's email address for typos or unnecessary spaces. For more information, go to https://support.google.com/mail/?p=NoSuchUser"
+      },
+      {
+        "provider": "Microsoft 365",
+        "message": "550 5.1.1 RESOLVER.ADR.RecipNotFound; not found"
+      },
+      {
+        "provider": "Apple iCloud",
+        "message": "550 5.1.1 <name@icloud.com>: user does not exist"
+      },
+      {
+        "provider": "Yahoo",
+        "message": "554 delivery error: dd This user doesn't have a yahoo.com account (name@yahoo.com) [0]"
+      },
+      {
+        "provider": "Postfix",
+        "message": "550 5.1.1 <name@example.com>: Recipient address rejected: User unknown in virtual mailbox table"
+      },
+      {
+        "provider": "cPanel / Exim",
+        "message": "550 No Such User Here"
+      },
+      {
+        "provider": "Mail.ru",
+        "message": "550 Message was not accepted -- invalid mailbox. Local mailbox name@mail.ru is unavailable: user not found"
+      }
+    ],
+    "en": {
+      "title": "550 5.1.1: Recipient address does not exist (user unknown)",
+      "summary": "550 5.1.1 is a permanent error meaning the mailbox you sent to doesn't exist on the receiving server. See the Gmail, Outlook and Yahoo wording and how to protect your list.",
+      "meaning": [
+        "The recipient's mail server is saying \"there's no mailbox at this address.\" The first digit, 5, means the failure is permanent; the middle 1 means the problem is the address; the last 1 means the mailbox wasn't found. Send to the same address tomorrow or next month and the result won't change.",
+        "The rejection arrives before your message content is even looked at, at the moment the server is asked about the recipient (the RCPT TO step). So the problem isn't your email, your IP or your domain: the address really doesn't exist. Providers word it differently, but they all say the same thing: \"does not exist\", \"user unknown\", \"no such user\", \"invalid mailbox\"."
+      ],
+      "what_to_do": "Remove the address from your list right away and add it to your suppression list. Sending again won't help; it only raises your bounce rate.",
+      "causes": [
+        "Typos: gmial.com, hotmial.com, a missing or extra letter in the name. This is the most common cause.",
+        "The person left the company and their work account was closed.",
+        "An old list collected years ago: some of the addresses no longer exist.",
+        "Guessed or purchased addresses (most first.last@company.com guesses don't exist).",
+        "Made-up addresses typed into a form on purpose (test@, asdf@)."
+      ],
+      "fix": [
+        {
+          "step": "Suppress the address",
+          "detail": "Sending services (Mailchimp, Brevo, SendGrid...) usually suppress hard bounces automatically. If you send from your own server, you have to do it."
+        },
+        {
+          "step": "Check for a typo",
+          "detail": "If the domain looks like a mangled familiar one (gmial.com), reach the person another way and ask for the right address; don't \"correct\" it and send yourself."
+        },
+        {
+          "step": "Look at the whole domain",
+          "detail": "If every address at one domain returns 5.1.1 on the same day, the problem is on the receiving side (for example a half-finished move to Microsoft 365). Retry one of them a few days later."
+        },
+        {
+          "step": "Verify before you send",
+          "detail": "Email verification asks the server whether the mailbox exists without sending an email, so you catch 5.1.1 addresses before the campaign goes out."
+        }
+      ]
+    },
+    "tr": {
+      "title": "550 5.1.1: Alıcı adresi yok (user unknown)",
+      "summary": "550 5.1.1, gönderdiğiniz kutunun alıcı sunucuda olmadığı anlamına gelen kalıcı bir hatadır. Gmail, Outlook, Yahoo'daki metinleri ve listenizi nasıl koruyacağınızı görün.",
+      "meaning": [
+        "Alıcının mail sunucusu \"bu adreste bir kutu yok\" diyor. Kodun ilk rakamı 5 hatanın kalıcı olduğunu, ortadaki 1 sorunun adreste olduğunu, son 1 de kutunun bulunamadığını söyler. Aynı adrese yarın da, gelecek ay da gönderseniz sonuç değişmez.",
+        "Bu ret mail içeriğine bakılmadan, sunucuya alıcı sorulduğu anda (RCPT TO adımında) gelir. Yani sorun sizin mailinizde, IP'nizde ya da alan adınızda değil; adres gerçekten yok. Sağlayıcıların metni farklıdır ama hepsi aynı şeyi söyler: \"does not exist\", \"user unknown\", \"no such user\", \"invalid mailbox\"."
+      ],
+      "what_to_do": "Adresi listeden hemen çıkarın ve bastırma listenize ekleyin. Tekrar göndermek hiçbir işe yaramaz, bounce oranınızı yükseltir.",
+      "causes": [
+        "Yazım hatası: gmial.com, hotmial.com, adın eksik ya da fazla harfi. En sık sebep budur.",
+        "Kişi işten ayrıldı, kurumsal hesabı kapatıldı.",
+        "Yıllar önce toplanmış eski liste: adreslerin bir kısmı artık yok.",
+        "Tahmin edilmiş ya da satın alınmış adresler (ad.soyad@firma.com gibi kalıpların çoğu yoktur).",
+        "Form doldururken bilerek uydurulmuş adres (test@, asdf@)."
+      ],
+      "fix": [
+        {
+          "step": "Adresi bastırın",
+          "detail": "Gönderim servisinizde (Mailchimp, Brevo, SendGrid...) hard bounce olan adresler genelde kendiliğinden bastırılır. Kendi sunucunuzdan gönderiyorsanız bunu siz yapın."
+        },
+        {
+          "step": "Yazım hatası mı bakın",
+          "detail": "Alan adı tanıdık bir adın bozulmuşu gibiyse (gmial.com) kişiye başka bir kanaldan ulaşıp doğru adresi isteyin; kendiniz \"düzeltip\" göndermeyin."
+        },
+        {
+          "step": "Aynı alan adına bakın",
+          "detail": "Bir alan adındaki adreslerin hepsi aynı gün 5.1.1 veriyorsa sorun alıcı taraftadır (ör. Microsoft 365'e taşınırken eksik kurulum). Birkaç gün sonra birini tekrar deneyin."
+        },
+        {
+          "step": "Göndermeden önce doğrulayın",
+          "detail": "Email doğrulama, mail göndermeden sunucuya kutunun olup olmadığını sorar. 5.1.1 dönecek adresleri gönderimden önce ayıklarsınız."
+        }
+      ]
+    }
+  },
+  {
+    "code": "550",
+    "enhanced": "5.1.2",
+    "also": [
+      "5.4.4",
+      "5.4.310"
+    ],
+    "kind": "hard",
+    "action": "remove",
+    "url": "https://mailvetted.com/bounce-codes/550-5-1-2",
+    "provider_messages": [
+      {
+        "provider": "Gmail (gönderen tarafı)",
+        "message": "DNS Error: DNS type 'mx' lookup of example.con responded with code NXDOMAIN Domain name not found: example.con"
+      },
+      {
+        "provider": "Microsoft 365",
+        "message": "550 5.4.310 DNS domain example.con does not exist [Message=InfoDomainNonexistent]"
+      },
+      {
+        "provider": "Exchange",
+        "message": "554 5.4.4 SMTPSEND.DNS.NonExistentDomain; nonexistent domain"
+      },
+      {
+        "provider": "Postfix",
+        "message": "Host or domain name not found. Name service error for name=example.con type=A: Host not found"
+      },
+      {
+        "provider": "Null MX (RFC 7505)",
+        "message": "556 5.1.10 Recipient address has null MX"
+      }
+    ],
+    "en": {
+      "title": "550 5.1.2: Domain not found",
+      "summary": "550 5.1.2, 5.4.4 and 5.4.310 say the recipient's domain doesn't exist or doesn't accept mail. Why your own server writes this bounce, and what to do.",
+      "meaning": [
+        "The part of the address after the @ sign, the domain, doesn't exist or doesn't accept mail. The middle 1 says the problem is the address; the last 2 says the destination system couldn't be found.",
+        "Unlike most bounces, this one is usually written by your own sending server, not the recipient's: there's no receiving server to talk to, because DNS says \"no such domain\" (NXDOMAIN). So the wording depends on the system you send with rather than the recipient: Gmail says \"DNS Error\", Microsoft uses 5.4.310 or 5.4.4, Postfix says \"Host or domain name not found\".",
+        "A domain can also exist and openly say it doesn't take mail: a \"null MX\" record (RFC 7505). Then you'll see 556 5.1.10; the meaning is the same, mail to this domain won't go through."
+      ],
+      "what_to_do": "Remove the address. If the domain is a typo of a well-known one (gmial.com), reach the person and ask for the right address.",
+      "causes": [
+        "A typo in the domain: gmial.com, hotmal.com, yaho.com, .con instead of .com.",
+        "The company closed and the domain expired.",
+        "The company moved to a new domain and dropped the old one.",
+        "The domain exists but has no MX record and doesn't accept mail itself, or publishes a null MX.",
+        "Rarely: the recipient's DNS servers are temporarily down (then the error says \"try again\" and is temporary)."
+      ],
+      "fix": [
+        {
+          "step": "Check the domain",
+          "detail": "Use an MX lookup to see whether the domain has an MX record. With no record at all, the address can't receive mail."
+        },
+        {
+          "step": "Fix typos, but not by guessing",
+          "detail": "Show a \"did you mean gmail.com?\" hint on your forms. Don't edit addresses on an existing list without asking the person."
+        },
+        {
+          "step": "Tell temporary DNS errors apart",
+          "detail": "\"Host not found, try again\" and 4.4.x codes are temporary; your server retries. NXDOMAIN is the permanent one."
+        },
+        {
+          "step": "Verify before you send",
+          "detail": "Verification checks the domain and MX first, so dead domains are filtered out before any email is sent."
+        }
+      ]
+    },
+    "tr": {
+      "title": "550 5.1.2: Alan adı bulunamadı (domain not found)",
+      "summary": "550 5.1.2, 5.4.4 ve 5.4.310 alıcının alan adının yok olduğunu ya da mail almadığını söyler. Bu bounce'u neden kendi sunucunuz üretir ve ne yapmalısınız?",
+      "meaning": [
+        "Adresin @ işaretinden sonraki kısmı, yani alan adı yok ya da mail almıyor. Kodun ortasındaki 1 adreste sorun olduğunu, sondaki 2 de hedef sistemin bulunamadığını söyler.",
+        "Diğer bounce'lardan farklı olarak bu hatayı genelde alıcı değil, sizin gönderim sunucunuz üretir: konuşacak bir alıcı sunucusu yoktur, çünkü DNS \"böyle bir alan adı yok\" (NXDOMAIN) der. Bu yüzden metin sağlayıcıdan çok sizin kullandığınız sisteme göre değişir: Gmail \"DNS Error\", Microsoft 5.4.310 ya da 5.4.4, Postfix \"Host or domain name not found\" yazar.",
+        "Bir alan adı var olup mail almadığını da açıkça söyleyebilir: \"null MX\" kaydı (RFC 7505). Bu durumda 556 5.1.10 görürsünüz; anlamı aynıdır, bu alan adına mail gitmez."
+      ],
+      "what_to_do": "Adresi listeden çıkarın. Alan adı bilinen bir adın yazım hatasıysa (gmial.com) kişiye ulaşıp doğrusunu isteyin.",
+      "causes": [
+        "Alan adında yazım hatası: gmial.com, hotmal.com, yaho.com, .con yerine .com.",
+        "Şirket kapanmış, alan adının süresi dolmuş.",
+        "Şirket yeni bir alan adına geçmiş, eskisini bırakmış.",
+        "Alan adı var ama MX kaydı yok ve kendisi de mail almıyor ya da null MX yayınlıyor.",
+        "Nadiren: alıcının DNS sunucuları geçici olarak çökmüş (bu durumda hata \"try again\" der ve geçicidir)."
+      ],
+      "fix": [
+        {
+          "step": "Alan adına bakın",
+          "detail": "MX sorgulama ile alan adının MX kaydı var mı kontrol edin. Hiç kaydı yoksa adres mail alamaz."
+        },
+        {
+          "step": "Yazım hatalarını düzeltin, ama tahminle değil",
+          "detail": "Formlarınızda \"gmial.com mu demek istediniz?\" uyarısı gösterin. Var olan listede kişiye sormadan düzeltmeyin."
+        },
+        {
+          "step": "Geçici DNS hatasını ayırın",
+          "detail": "\"Host not found, try again\" ya da 4.4.x kodları geçicidir; sunucunuz tekrar dener. Kalıcı olan NXDOMAIN'dir."
+        },
+        {
+          "step": "Göndermeden önce doğrulayın",
+          "detail": "Doğrulama ilk adımda alan adını ve MX'i kontrol eder; ölü alan adları mail gönderilmeden ayıklanır."
+        }
+      ]
+    }
+  },
+  {
+    "code": "550",
+    "enhanced": "5.1.10",
+    "also": [
+      "5.5.0"
+    ],
+    "kind": "hard",
+    "action": "remove",
+    "url": "https://mailvetted.com/bounce-codes/550-5-1-10",
+    "provider_messages": [
+      {
+        "provider": "Microsoft 365",
+        "message": "550 5.1.10 RESOLVER.ADR.RecipientNotFound; Recipient name@contoso.com not found by SMTP address lookup"
+      },
+      {
+        "provider": "Outlook.com / Hotmail",
+        "message": "550 5.5.0 Requested action not taken: mailbox unavailable"
+      }
+    ],
+    "en": {
+      "title": "550 5.1.10 RecipientNotFound: Microsoft 365 bounce fix",
+      "summary": "550 5.1.10 RESOLVER.ADR.RecipientNotFound is Microsoft 365's \"this address isn't in our directory\" error. How to tell a missing mailbox from a configuration mistake.",
+      "meaning": [
+        "This code only comes from Microsoft. The recipient's domain is hosted in Microsoft 365 (Exchange Online), and Microsoft couldn't find the address in its directory. The result is the same as 5.1.1: the mailbox doesn't exist, and it's permanent.",
+        "There's one important twist: sometimes your own Microsoft 365 tenant generates this rejection, not the recipient's. If the recipient's domain is also set up as an \"authoritative\" accepted domain in your tenant (left over from a merger or a migration in progress), Microsoft looks the address up in your own directory instead of sending the mail out, doesn't find it, and returns 5.1.10. In that case the address actually exists.",
+        "Personal accounts such as Outlook.com, Hotmail and Live show the same situation as \"550 5.5.0 Requested action not taken: mailbox unavailable\"."
+      ],
+      "what_to_do": "If the address really doesn't exist, remove it. If every address at the same domain returns 5.1.10, check your own Microsoft 365 setup first.",
+      "causes": [
+        "A typo in the address, or a deleted account (most common).",
+        "The person left the company and their license was removed.",
+        "The recipient's domain is registered as an \"Authoritative\" accepted domain in your own tenant.",
+        "The recipient's company is moving to Microsoft 365 and the mailbox hasn't been created or migrated yet."
+      ],
+      "fix": [
+        {
+          "step": "Look at the server in the bounce",
+          "detail": "If the server name in the error belongs to your own tenant rather than the recipient's, the rejection is coming from your side."
+        },
+        {
+          "step": "Check your accepted domains",
+          "detail": "Exchange admin center > Mail flow > Accepted domains. If a domain that isn't yours is listed, remove it or set it to \"Internal relay\"."
+        },
+        {
+          "step": "Check the recipient's MX",
+          "detail": "If the domain's MX points to Microsoft (*.mail.protection.outlook.com) and everyone there returns 5.1.10, let the recipient's IT team know."
+        },
+        {
+          "step": "Remove it if it's really gone",
+          "detail": "If only one address returned it, the most likely reason is that the person left; take it off your list."
+        }
+      ]
+    },
+    "tr": {
+      "title": "550 5.1.10: Microsoft 365'te alıcı bulunamadı hatası",
+      "summary": "550 5.1.10 RESOLVER.ADR.RecipientNotFound, Microsoft 365'in \"bu adres rehberimizde yok\" hatasıdır. Ne zaman gerçekten adres yok, ne zaman ayar hatası; nasıl anlarsınız?",
+      "meaning": [
+        "Bu kod sadece Microsoft'tan gelir. Alıcının alan adı Microsoft 365'te (Exchange Online) barındırılıyor ve Microsoft kendi adres rehberinde bu adresi bulamadı. Sonuç 5.1.1 ile aynıdır: kutu yok, kalıcı hata.",
+        "Önemli bir fark var: bu reddi bazen alıcının değil, sizin kendi Microsoft 365 hesabınız üretir. Alıcının alan adı sizin kiracınızda (tenant) da \"yetkili alan adı\" olarak tanımlıysa (eski bir birleşmeden, devam eden bir taşımadan kalmışsa), Microsoft maili dışarı göndermek yerine kendi rehberinize bakar ve orada bulamayınca 5.1.10 döner. Bu durumda adres aslında vardır.",
+        "Outlook.com, Hotmail ve Live gibi kişisel hesaplarda aynı durum \"550 5.5.0 Requested action not taken: mailbox unavailable\" olarak görünür."
+      ],
+      "what_to_do": "Adres gerçekten yoksa listeden çıkarın. Aynı alan adındaki herkese 5.1.10 alıyorsanız önce kendi Microsoft 365 ayarınıza bakın.",
+      "causes": [
+        "Adres yazım hatalı ya da hesap silinmiş (en sık).",
+        "Kişi şirketten ayrıldı, lisansı kaldırıldı.",
+        "Kendi kiracınızda alıcının alan adı \"Authoritative\" kabul edilmiş alan adı olarak kayıtlı.",
+        "Alıcı şirket Microsoft 365'e taşınıyor; kutu henüz oluşturulmamış ya da eski sistemdeki adres taşınmamış."
+      ],
+      "fix": [
+        {
+          "step": "Bounce mesajında sunucuya bakın",
+          "detail": "Hata metnindeki sunucu adı sizin alan adınıza aitse (ör. sizinfirma-com.mail.protection.outlook.com değil de kendi kiracınız) red sizin taraftan geliyordur."
+        },
+        {
+          "step": "Kabul edilen alan adlarını kontrol edin",
+          "detail": "Exchange yönetim merkezi > Mail akışı > Kabul edilen alan adları. Size ait olmayan bir alan adı varsa kaldırın ya da \"Internal relay\" yapın."
+        },
+        {
+          "step": "Alıcının MX kaydına bakın",
+          "detail": "Alan adının MX'i Microsoft'u (*.mail.protection.outlook.com) gösteriyorsa ve herkes 5.1.10 dönüyorsa alıcının BT ekibine haber verin."
+        },
+        {
+          "step": "Adres gerçekten yoksa silin",
+          "detail": "Tek bir adres için geldiyse en olası sebep kişinin ayrılmasıdır; listeden çıkarın."
+        }
+      ]
+    }
+  },
+  {
+    "code": "550",
+    "enhanced": "5.2.1",
+    "also": [
+      "4.2.1"
+    ],
+    "kind": "hard",
+    "action": "remove",
+    "url": "https://mailvetted.com/bounce-codes/550-5-2-1",
+    "provider_messages": [
+      {
+        "provider": "Gmail",
+        "message": "550-5.2.1 The email account that you tried to reach is disabled. For more information, go to https://support.google.com/mail/?p=DisabledUser"
+      },
+      {
+        "provider": "Gmail (4.2.1, geçici)",
+        "message": "450-4.2.1 The user you are trying to contact is receiving mail at a rate that prevents additional messages from being delivered. For more information, go to https://support.google.com/mail/?p=ReceivingRate"
+      },
+      {
+        "provider": "RFC 3463 metni",
+        "message": "550 5.2.1 Mailbox disabled, not accepting messages"
+      }
+    ],
+    "en": {
+      "title": "550 5.2.1: Account disabled (mailbox disabled)",
+      "summary": "550 5.2.1 means the recipient's account exists but has been disabled or suspended. Gmail's \"account is disabled\" error, how it differs from temporary 4.2.1, and the right call for your list.",
+      "meaning": [
+        "The address existed once but is now switched off: the account was suspended, disabled or is on its way to being deleted. The middle 2 says the problem is the mailbox; the last 1 says the mailbox isn't accepting mail.",
+        "At Gmail this usually shows up for accounts that went unused for a long time, were closed for breaking the rules, or were closed by their owner. Google can delete personal accounts that have been inactive for two years; a disabled account is eventually deleted and starts returning 5.1.1.",
+        "4.2.1, with the same digits, is something completely different: it's Gmail's \"the recipient is receiving mail too fast\" warning. It's temporary and the account is open."
+      ],
+      "what_to_do": "Treat 5.2.1 as a hard bounce and remove the address. If you got 4.2.1, the address is fine; your server will retry shortly.",
+      "causes": [
+        "An account unused for a long time and closed by the provider.",
+        "An account suspended for breaking the provider's rules.",
+        "A work account locked after the person left, before it's deleted.",
+        "(For 4.2.1) Too many messages to one recipient in a short time: a looping auto-reply or form."
+      ],
+      "fix": [
+        {
+          "step": "Suppress 5.2.1",
+          "detail": "Disabled accounts are rarely reopened, and if they are, the owner probably doesn't use them anymore."
+        },
+        {
+          "step": "Wait on 4.2.1",
+          "detail": "Your server keeps the message in its queue and retries; nothing to do. If it keeps happening, look at how many messages one person gets from you in a short time."
+        },
+        {
+          "step": "Filter out unengaged addresses",
+          "detail": "Disabled accounts are usually ones that haven't opened anything in months. Keep long-inactive subscribers in a separate segment."
+        },
+        {
+          "step": "Verify your list regularly",
+          "detail": "Lists decay by roughly 2% a month; verifying every 3–6 months catches closed accounts before you send."
+        }
+      ]
+    },
+    "tr": {
+      "title": "550 5.2.1: Hesap devre dışı (mailbox disabled)",
+      "summary": "550 5.2.1, alıcının hesabı var ama kapatılmış ya da askıya alınmış demektir. Gmail'in \"account is disabled\" hatası, geçici 4.2.1 ile farkı ve listeniz için doğru karar.",
+      "meaning": [
+        "Adres bir zamanlar vardı ama şu an kapalı: hesap askıya alınmış, devre dışı bırakılmış ya da silinme sürecinde. Kodun ortasındaki 2 sorunun kutuda olduğunu, sondaki 1 de kutunun mail kabul etmediğini söyler.",
+        "Gmail'de bu genellikle uzun süre kullanılmayan, kuralları ihlal ettiği için kapatılan ya da sahibinin kapattığı hesaplarda görülür. Google iki yıl kullanılmayan kişisel hesapları silebiliyor; devre dışı bir hesap bir süre sonra tamamen silinir ve 5.1.1 döndürmeye başlar.",
+        "Aynı rakamları taşıyan 4.2.1 ise bambaşkadır: Gmail'in \"alıcı çok hızlı mail alıyor\" uyarısıdır, geçicidir ve hesap açıktır."
+      ],
+      "what_to_do": "5.2.1'i hard bounce sayın ve adresi listeden çıkarın. 4.2.1 aldıysanız adres sağlam; sunucunuz biraz sonra tekrar dener.",
+      "causes": [
+        "Uzun süredir kullanılmayan, sağlayıcının kapattığı hesap.",
+        "Kuralları ihlal ettiği için askıya alınan hesap.",
+        "Şirketten ayrılan kişinin, silinmeden önce kilitlenen kurumsal hesabı.",
+        "(4.2.1 için) Alıcıya kısa sürede çok fazla mail gitmesi: döngüye giren bir otomatik yanıt ya da form."
+      ],
+      "fix": [
+        {
+          "step": "5.2.1'i bastırın",
+          "detail": "Devre dışı hesapların geri açılması nadirdir; açılsa bile sahibi büyük ihtimalle artık kullanmıyordur."
+        },
+        {
+          "step": "4.2.1'de bekleyin",
+          "detail": "Sunucunuz maili kuyrukta tutar ve tekrar dener; bir şey yapmanıza gerek yok. Sürekli oluyorsa aynı kişiye kısa sürede kaç mail gittiğine bakın."
+        },
+        {
+          "step": "Etkileşimsiz adresleri ayıklayın",
+          "detail": "Devre dışı hesaplar genelde aylardır açılmayan adreslerdir. Uzun süredir hiç açmayanları ayrı bir segmentte tutun."
+        },
+        {
+          "step": "Listeyi düzenli doğrulayın",
+          "detail": "Liste her ay yaklaşık %2 bozulur; 3–6 ayda bir doğrulamak kapanan hesapları gönderimden önce yakalar."
+        }
+      ]
+    }
+  },
+  {
+    "code": "550",
+    "enhanced": "5.4.1",
+    "also": [],
+    "kind": "hard",
+    "action": "remove",
+    "url": "https://mailvetted.com/bounce-codes/550-5-4-1",
+    "provider_messages": [
+      {
+        "provider": "Microsoft 365",
+        "message": "550 5.4.1 Recipient address rejected: Access denied. AS(201806281) [DM6NAM12FT034.eop-nam12.prod.protection.outlook.com]"
+      },
+      {
+        "provider": "Microsoft 365 (alan adı yok)",
+        "message": "550 5.4.1 Relay Access Denied"
+      },
+      {
+        "provider": "Postfix",
+        "message": "554 5.7.1 <name@example.com>: Relay access denied"
+      }
+    ],
+    "en": {
+      "title": "550 5.4.1: Recipient address rejected: Access denied",
+      "summary": "550 5.4.1 Access denied is Microsoft 365 rejecting the recipient at the door. What AS(201806281) means, how it differs from \"Relay Access Denied\", and what to do.",
+      "meaning": [
+        "This error almost always comes from Microsoft 365, and it describes two different situations.",
+        "\"Recipient address rejected: Access denied. AS(201806281)\" is Microsoft's Directory-Based Edge Blocking. The recipient's company told Microsoft to accept mail only for addresses in its directory; the address isn't there, so the message is rejected at the door. In practice it means the address doesn't exist. It's a hard bounce.",
+        "\"Relay Access Denied\" is something else: the domain's MX record still points to Microsoft, but the domain is no longer set up in any Microsoft 365 tenant (for example the company moved to another provider and forgot to update its MX). The problem is on the receiving side; the address may exist but can't receive mail right now."
+      ],
+      "what_to_do": "If you see AS(201806281), remove the address. \"Relay Access Denied\" is the recipient's misconfiguration; retry in a few days and remove it if it persists.",
+      "causes": [
+        "The address doesn't exist or was closed, and the recipient uses directory-based blocking.",
+        "The person left and their mailbox was deleted.",
+        "The domain was removed from Microsoft 365, but its MX record still points to Microsoft.",
+        "Your own server is trying to relay to a domain it doesn't host (Postfix's \"Relay access denied\")."
+      ],
+      "fix": [
+        {
+          "step": "Read the AS code",
+          "detail": "AS(201806281) = the address isn't in the directory. Add it to your suppression list."
+        },
+        {
+          "step": "Check the MX record",
+          "detail": "For \"Relay Access Denied\", look up the recipient domain's MX. If it points to Microsoft but the recipient uses another provider, let them know."
+        },
+        {
+          "step": "Check your own server",
+          "detail": "If Postfix says \"Relay access denied\", the server you hand mail to isn't relaying for you: check SMTP authentication and the submission port (587)."
+        },
+        {
+          "step": "Verify before you send",
+          "detail": "Microsoft 365 domains with directory-based blocking give a clear \"invalid\" result for missing addresses during verification."
+        }
+      ]
+    },
+    "tr": {
+      "title": "550 5.4.1: Alıcı adresi reddedildi (Access denied)",
+      "summary": "550 5.4.1 Access denied, Microsoft 365'in alıcıyı daha kapıda reddettiği hatadır. AS(201806281) ne demek, \"Relay Access Denied\" ile farkı ne, ne yapmalısınız?",
+      "meaning": [
+        "Bu hata neredeyse her zaman Microsoft 365'ten gelir ve iki farklı durumu anlatır.",
+        "\"Recipient address rejected: Access denied. AS(201806281)\" Microsoft'un rehber tabanlı kenar engellemesidir (Directory-Based Edge Blocking). Alıcı şirket Microsoft'a \"sadece rehberimizde olan adreslere mail kabul et\" demiş; adres rehberde olmadığı için mail kapıda reddedilir. Pratikte anlamı: adres yok. Bu bir hard bounce'tur.",
+        "\"Relay Access Denied\" ise başka bir şeydir: alan adının MX kaydı hâlâ Microsoft'u gösteriyor ama alan adı artık hiçbir Microsoft 365 hesabında tanımlı değil (ör. şirket başka bir sağlayıcıya geçti, MX'i güncellemeyi unuttu). Sorun alıcı taraftadır; adres var olabilir ama şu an mail alamaz."
+      ],
+      "what_to_do": "AS(201806281) gördüyseniz adresi listeden çıkarın. \"Relay Access Denied\" ise alıcının ayar hatasıdır; birkaç gün sonra tekrar deneyin, sürerse çıkarın.",
+      "causes": [
+        "Adres yok ya da kapatılmış; alıcı şirket rehber tabanlı engellemeyi kullanıyor.",
+        "Kişi ayrılmış, kutusu silinmiş.",
+        "Alan adı Microsoft 365'ten çıkarılmış ama MX kaydı hâlâ Microsoft'u gösteriyor.",
+        "Kendi sunucunuz, barındırmadığı bir alan adına mail aktarmaya çalışıyor (Postfix'teki \"Relay access denied\")."
+      ],
+      "fix": [
+        {
+          "step": "Metindeki AS kodunu okuyun",
+          "detail": "AS(201806281) = adres rehberde yok. Adresi bastırma listenize ekleyin."
+        },
+        {
+          "step": "MX kaydına bakın",
+          "detail": "\"Relay Access Denied\" geldiyse MX sorgulama ile alıcı alan adının MX'ine bakın. Microsoft'u gösteriyorsa ama alıcı başka bir sağlayıcı kullanıyorsa onlara haber verin."
+        },
+        {
+          "step": "Kendi sunucunuzu kontrol edin",
+          "detail": "Postfix'ten \"Relay access denied\" alıyorsanız maili gönderdiğiniz sunucu sizin adınıza dışarı aktarım yapmıyordur: kimlik doğrulama (SMTP AUTH) ve gönderim portunu (587) kontrol edin."
+        },
+        {
+          "step": "Göndermeden önce doğrulayın",
+          "detail": "Rehber tabanlı engelleme yapan Microsoft 365 alan adlarında olmayan adresler doğrulamada net olarak \"geçersiz\" çıkar."
+        }
+      ]
+    }
+  },
+  {
+    "code": "550",
+    "enhanced": "5.7.1",
+    "also": [],
+    "kind": "block",
+    "action": "keep",
+    "url": "https://mailvetted.com/bounce-codes/550-5-7-1",
+    "provider_messages": [
+      {
+        "provider": "Outlook.com / Hotmail",
+        "message": "550 5.7.1 Unfortunately, messages from [203.0.113.10] weren't sent. Please contact your Internet service provider since part of their network is on our block list (S3150). You can also refer your provider to http://mail.live.com/mail/troubleshooting.aspx#errors."
+      },
+      {
+        "provider": "Gmail",
+        "message": "550-5.7.1 [203.0.113.10] Our system has detected that this message is likely unsolicited mail. To reduce the amount of spam sent to Gmail, this message has been blocked. For more information, go to https://support.google.com/mail/?p=UnsolicitedMessageError"
+      },
+      {
+        "provider": "Microsoft 365 (grup)",
+        "message": "550 5.7.1 RESOLVER.RST.AuthRequired; authentication required"
+      },
+      {
+        "provider": "Exchange (aktarım)",
+        "message": "550 5.7.1 Unable to relay"
+      },
+      {
+        "provider": "Yandex",
+        "message": "550 5.7.1 No such user!"
+      },
+      {
+        "provider": "Kurumsal mail sunucusu",
+        "message": "554 5.7.1 This message does not meet our delivery requirements"
+      }
+    ],
+    "en": {
+      "title": "550 5.7.1: Message rejected for policy or spam reasons",
+      "summary": "550 5.7.1 is a generic \"not allowed\" code: Outlook's S3150 block, Gmail's spam rejection, a group permission or a relay error. How to tell which one from the text.",
+      "meaning": [
+        "In the standard, 5.7.1 means \"delivery not authorized\"; the 7 says the problem is security or policy. Servers use this code for very different reasons, so the real information is in the text next to it.",
+        "There are four common cases. (1) Outlook.com's \"block list (S3150)\" text: your sending IP, or the network it belongs to, is on Microsoft's own block list. (2) Gmail's \"likely unsolicited mail\" text: this message was judged as spam based on content and reputation and rejected. (3) \"AuthRequired\" in Microsoft 365: the recipient is a distribution group that only accepts mail from inside the company. (4) \"Unable to relay\": you handed the message to a server that won't relay mail out on your behalf.",
+        "One exception matters: Yandex also uses 5.7.1 for mailboxes that don't exist (\"No such user!\"). Then the address is gone and should be removed.",
+        "Servers that companies run themselves (Postfix, mailcow, Exchange, corporate spam gateways) often give the same rejection with code 554 and a generic text such as \"This message does not meet our delivery requirements\" or \"Delivery not authorized\". If the text doesn't name a blacklist, the problem is most likely not your IP but the recipient company's own filter rule: a score threshold, a sender domain rule, or a country or IP allow list."
+      ],
+      "what_to_do": "Don't delete the address; the problem is usually your sending. Read the text first. The one exception is Yandex's \"No such user!\": that address doesn't exist, so remove it.",
+      "causes": [
+        "Your sending IP or IP block is on Microsoft's block list (S3150, S3140).",
+        "The message was judged as spam because of its content, links or sender reputation.",
+        "After high complaint or bounce rates, the provider started rejecting your mail.",
+        "The recipient is a group or shared mailbox closed to outside senders.",
+        "Your sending server refuses unauthenticated relaying."
+      ],
+      "fix": [
+        {
+          "step": "Read the text",
+          "detail": "S3150 / \"block list\" means an IP problem; \"unsolicited\" means content and reputation; \"AuthRequired\" is the recipient's group setting; \"relay\" is your own sending setup."
+        },
+        {
+          "step": "Get the Outlook block lifted",
+          "detail": "For S3150, request delisting through Microsoft's Sender Support form and sign up for Microsoft SNDS to watch your IP's status."
+        },
+        {
+          "step": "Check blacklists",
+          "detail": "Scan your IP and domain with a free blacklist checker; you may be listed elsewhere too."
+        },
+        {
+          "step": "Harden your sending",
+          "detail": "Fix SPF, DKIM and DMARC, verify your list, don't mail people who didn't opt in, and include an unsubscribe link."
+        },
+        {
+          "step": "If you're mailing a group",
+          "detail": "Ask the recipient's company to open the group to outside senders or to allow-list your domain."
+        }
+      ]
+    },
+    "tr": {
+      "title": "550 5.7.1: Mail politika ya da spam gerekçesiyle reddedildi",
+      "summary": "550 5.7.1 genel bir \"izin yok\" kodudur: Outlook'un S3150 engeli, Gmail'in spam reddi, grup izni ya da aktarım hatası olabilir. Metinden hangisi olduğunu nasıl anlarsınız?",
+      "meaning": [
+        "5.7.1 standartta \"teslim izni yok\" demektir; sondaki 7 sorunun güvenlik ya da politika olduğunu söyler. Sunucular bu kodu çok farklı sebeplerle kullanır, bu yüzden asıl bilgi kodun yanındaki metindedir.",
+        "En sık dört durum var. (1) Outlook.com'un \"block list (S3150)\" metni: gönderim IP'niz ya da IP'nizin bulunduğu ağ Microsoft'un kendi engel listesinde. (2) Gmail'in \"likely unsolicited mail\" metni: bu mail içerik ve itibar yüzünden spam sayılıp reddedildi. (3) Microsoft 365'te \"AuthRequired\": alıcı bir dağıtım grubu ve sadece şirket içinden mail kabul ediyor. (4) \"Unable to relay\": maili, sizin adınıza dışarıya aktarım yapmayan bir sunucuya verdiniz.",
+        "Bir istisna önemli: Yandex olmayan kutular için de 5.7.1 kullanır (\"No such user!\"). Bu durumda adres yoktur ve listeden çıkarılmalıdır.",
+        "Şirketlerin kendi kurduğu sunucular (Postfix, mailcow, Exchange, kurumsal spam duvarları) aynı reddi çoğunlukla 554 koduyla ve \"This message does not meet our delivery requirements\" ya da \"Delivery not authorized\" gibi genel bir metinle verir. Metinde bir kara liste adı geçmiyorsa sorun büyük ihtimalle IP'niz değil, alıcı şirketin kendi filtre kuralıdır: puan sınırı, gönderen alan adı kuralı, ülke ya da IP izin listesi gibi."
+      ],
+      "what_to_do": "Adresi silmeyin; sorun çoğunlukla sizin gönderiminizde. Önce metni okuyun. Tek istisna Yandex'in \"No such user!\" metni: o adres yok, listeden çıkarın.",
+      "causes": [
+        "Gönderim IP'niz ya da IP bloğunuz Microsoft'un engel listesinde (S3150, S3140).",
+        "Mail içeriği, linkler ya da gönderen itibarı yüzünden spam sayıldı.",
+        "Yüksek şikâyet ya da bounce oranından sonra sağlayıcı gönderimlerinizi reddetmeye başladı.",
+        "Alıcı adres dış göndericilere kapalı bir grup ya da paylaşılan kutu.",
+        "Gönderim sunucunuz kimlik doğrulamasız aktarımı (relay) reddediyor."
+      ],
+      "fix": [
+        {
+          "step": "Metni okuyun",
+          "detail": "S3150 / \"block list\" ise IP sorunudur; \"unsolicited\" ise içerik ve itibar; \"AuthRequired\" alıcının grup ayarı; \"relay\" ise sizin gönderim ayarınız."
+        },
+        {
+          "step": "Outlook engelini kaldırtın",
+          "detail": "S3150 için Microsoft'un gönderici destek formundan (Sender Support) \"delist\" isteyin; Microsoft SNDS'ye kaydolup IP'nizin rengini takip edin."
+        },
+        {
+          "step": "Kara listelere bakın",
+          "detail": "IP'nizi ve alan adınızı ücretsiz kara liste kontrolüyle tarayın; başka listelerde de olabilirsiniz."
+        },
+        {
+          "step": "Gönderimi sağlamlaştırın",
+          "detail": "SPF, DKIM ve DMARC'ı düzeltin, listenizi doğrulayın, izin almadığınız adreslere göndermeyin, abonelikten çıkış linki ekleyin."
+        },
+        {
+          "step": "Gruba gönderiyorsanız",
+          "detail": "Alıcı şirketten grubun dış göndericilere açılmasını ya da sizin alan adınızın izin listesine eklenmesini isteyin."
+        }
+      ]
+    }
+  },
+  {
+    "code": "550",
+    "enhanced": "5.7.25",
+    "also": [],
+    "kind": "block",
+    "action": "keep",
+    "url": "https://mailvetted.com/bounce-codes/550-5-7-25",
+    "provider_messages": [
+      {
+        "provider": "Gmail",
+        "message": "550-5.7.25 [203.0.113.10] The IP address sending this message does not have a PTR record setup, or the corresponding forward DNS entry does not point to the sending IP. As a policy, Gmail does not accept messages from IPs with missing PTR records."
+      },
+      {
+        "provider": "Gmail (IPv6)",
+        "message": "550-5.7.1 [2001:db8::25] Our system has detected that this message does not meet IPv6 sending guidelines regarding PTR records and authentication."
+      }
+    ],
+    "en": {
+      "title": "550 5.7.25: Sending IP has no reverse DNS (PTR) record",
+      "summary": "550 5.7.25 means Gmail won't accept mail from servers without a reverse DNS (PTR) record, or whose PTR doesn't resolve back to their IP. What PTR is, who adds it, and how to check.",
+      "meaning": [
+        "Every mail server's IP address should have a reverse DNS (PTR) record: looking up the IP should return a name (for example mail.company.com), and that name should point back to the same IP. This is called forward-confirmed reverse DNS (FCrDNS).",
+        "Gmail checks this on every connection. If there's no PTR, or the PTR's name points to another IP, the message is rejected with 5.7.25. Sending over IPv6 is stricter; then you'll see 5.7.1 with the \"IPv6 sending guidelines\" text.",
+        "The problem isn't the recipients; it's the DNS of your sending server. It's one of the most common errors when sending from a newly rented server (VPS) for the first time."
+      ],
+      "what_to_do": "Don't delete the addresses. Get a PTR record set for your sending IP and make sure that name points back to the same IP.",
+      "causes": [
+        "The server is newly rented; the IP's PTR is the provider's default name or missing.",
+        "There's a PTR, but the name it shows has no A record or points to another IP.",
+        "The server sends over IPv6, but the IPv6 address has no PTR.",
+        "The mail server sends from the wrong IP (on servers with several IPs)."
+      ],
+      "fix": [
+        {
+          "step": "Your IP provider adds the PTR",
+          "detail": "The PTR record isn't set in your domain's DNS but in the panel of the IP's owner (your server provider: OVH, Hetzner, AWS...)."
+        },
+        {
+          "step": "Add the forward record too",
+          "detail": "For the name in the PTR (for example mail.company.com), add an A (or AAAA) record in your own DNS pointing to the same IP."
+        },
+        {
+          "step": "Match the HELO name",
+          "detail": "Have your server introduce itself (HELO/EHLO) with the same name."
+        },
+        {
+          "step": "Turn off or finish IPv6",
+          "detail": "If you can't set a PTR for IPv6, configure your mail server to send over IPv4 only."
+        },
+        {
+          "step": "Check it",
+          "detail": "Send a message to a mail server test; the report shows the PTR, HELO and IP match."
+        }
+      ]
+    },
+    "tr": {
+      "title": "550 5.7.25: Gönderen IP'nin ters DNS (PTR) kaydı yok",
+      "summary": "550 5.7.25, Gmail'in ters DNS (PTR) kaydı olmayan ya da PTR'si kendi IP'sine geri dönmeyen sunuculardan mail almadığını söyler. PTR nedir, kim ekler, nasıl kontrol edilir?",
+      "meaning": [
+        "Her mail sunucusunun IP adresi için bir ters DNS (PTR) kaydı olmalı: IP'yi sorduğunuzda bir ad dönmeli (ör. mail.firma.com) ve o ad da aynı IP'ye çıkmalı. Buna \"ileri ve geri eşleşen DNS\" (FCrDNS) denir.",
+        "Gmail bu eşleşmeyi her bağlantıda kontrol eder. PTR yoksa ya da PTR'deki ad başka bir IP'ye çıkıyorsa mail 5.7.25 ile reddedilir. IPv6'dan gönderirken kurallar daha sıkıdır; o zaman \"IPv6 sending guidelines\" metniyle 5.7.1 görürsünüz.",
+        "Sorun alıcılarda değil, mail gönderen sunucunuzun DNS'indedir. Yeni kiralanmış bir sunucudan (VPS) ilk kez mail gönderirken en sık görülen hatalardan biridir."
+      ],
+      "what_to_do": "Adresleri silmeyin. Gönderen IP'niz için PTR kaydı açtırın ve o adın aynı IP'ye çıktığından emin olun.",
+      "causes": [
+        "Sunucu yeni kiralandı; IP'nin PTR'si sağlayıcının varsayılan adında ya da hiç yok.",
+        "PTR kaydı var ama gösterdiği adın A kaydı yok ya da başka bir IP'ye çıkıyor.",
+        "Sunucu IPv6 ile gönderiyor ama IPv6 adresinin PTR'si yok.",
+        "Mail sunucusu yanlış IP'den çıkıyor (birden fazla IP'li sunucularda)."
+      ],
+      "fix": [
+        {
+          "step": "PTR'yi IP sağlayıcınız ekler",
+          "detail": "PTR kaydı alan adınızın DNS'inde değil, IP'nin sahibinin (sunucu sağlayıcınız: OVH, Hetzner, AWS...) panelinde ayarlanır."
+        },
+        {
+          "step": "İleri kaydı da ekleyin",
+          "detail": "PTR'ye yazdığınız ad (ör. mail.firma.com) için kendi DNS'inizde aynı IP'yi gösteren bir A (ya da AAAA) kaydı ekleyin."
+        },
+        {
+          "step": "HELO adını eşleyin",
+          "detail": "Sunucunuzun kendini tanıttığı ad (HELO/EHLO) da aynı ad olsun."
+        },
+        {
+          "step": "IPv6'yı kapatın ya da tamamlayın",
+          "detail": "IPv6 için PTR ayarlayamıyorsanız mail sunucunuzu sadece IPv4 kullanacak şekilde ayarlayın."
+        },
+        {
+          "step": "Kontrol edin",
+          "detail": "Mail sunucusu testine bir mail gönderin; rapor PTR, HELO ve IP eşleşmesini gösterir."
+        }
+      ]
+    }
+  },
+  {
+    "code": "550",
+    "enhanced": "5.7.26",
+    "also": [
+      "5.7.9"
+    ],
+    "kind": "block",
+    "action": "keep",
+    "url": "https://mailvetted.com/bounce-codes/550-5-7-26",
+    "provider_messages": [
+      {
+        "provider": "Gmail (kimlik doğrulama yok)",
+        "message": "550-5.7.26 This mail has been blocked because the sender is unauthenticated. Gmail requires all senders to authenticate with either SPF or DKIM. Authentication results: DKIM = did not pass SPF [example.com] with ip: [203.0.113.10] = did not pass"
+      },
+      {
+        "provider": "Gmail (DMARC)",
+        "message": "550-5.7.26 Unauthenticated email from example.com is not accepted due to domain's DMARC policy. Please contact the administrator of example.com domain if this was a legitimate mail. To learn about the DMARC initiative, go to https://support.google.com/mail/?p=DmarcRejection"
+      },
+      {
+        "provider": "Yahoo",
+        "message": "550 5.7.9 This mail has been blocked because the sender is unauthenticated. Yahoo requires all senders to authenticate with either SPF or DKIM."
+      }
+    ],
+    "en": {
+      "title": "550 5.7.26: Sender unauthenticated (SPF, DKIM, DMARC)",
+      "summary": "550 5.7.26 is Gmail rejecting mail that doesn't pass SPF/DKIM or fails your DMARC policy. How to read the \"Authentication results\" line and fix it.",
+      "meaning": [
+        "Gmail couldn't confirm that your message really came from your domain, so it rejected it. Since February 2024, everyone sending to Gmail must pass at least SPF or DKIM; senders of more than 5,000 messages a day need all three of SPF, DKIM and DMARC.",
+        "There are two texts. \"sender is unauthenticated\" means neither SPF nor DKIM passed; the \"Authentication results\" line below it shows which one failed and why. \"due to domain's DMARC policy\" means your domain's DMARC record says p=reject (or p=quarantine) and the message failed DMARC.",
+        "To pass DMARC, SPF or DKIM must not only pass but also be aligned with the domain in your From line: if a service like Brevo or Mailchimp signs with its own domain, DMARC still fails."
+      ],
+      "what_to_do": "Don't delete the addresses; the problem is your domain settings. Fix SPF, DKIM and DMARC, then send again.",
+      "causes": [
+        "The service sending your mail (CRM, marketing tool, new server) isn't in your SPF record.",
+        "There's no DKIM signature, or the service signs with its own domain (no alignment).",
+        "Your SPF record goes over the 10 DNS lookup limit and returns \"permerror\".",
+        "DMARC is p=reject but not all your sending sources are ready yet.",
+        "The message passed through a forward: SPF broke and there was no DKIM."
+      ],
+      "fix": [
+        {
+          "step": "Read the results line",
+          "detail": "\"DKIM = did not pass\" and \"SPF ... = did not pass\" tell you which is missing; the domain in brackets shows which domain SPF was checked for."
+        },
+        {
+          "step": "Add the service to SPF",
+          "detail": "Add your sending service's include value to your SPF record; keep a single SPF record and stay under 10 lookups."
+        },
+        {
+          "step": "Turn on DKIM with your own domain",
+          "detail": "Verify your domain in the service's panel and add the DKIM record it gives you. If you run your own server, generate a DKIM key."
+        },
+        {
+          "step": "Tighten DMARC step by step",
+          "detail": "Start with p=none, confirm in reports that all your sources pass, then move to quarantine and reject."
+        },
+        {
+          "step": "Check the records",
+          "detail": "Test all three records at once with an SPF/DKIM/DMARC checker, and see whether you meet Gmail's bulk sender rules."
+        }
+      ]
+    },
+    "tr": {
+      "title": "550 5.7.26: Gönderen doğrulanmadı (SPF, DKIM, DMARC)",
+      "summary": "550 5.7.26, Gmail'in SPF/DKIM'i geçmeyen ya da DMARC politikanıza takılan mailleri reddettiği hatadır. Metindeki \"Authentication results\" satırı nasıl okunur, nasıl düzeltilir?",
+      "meaning": [
+        "Gmail mailinizin gerçekten sizin alan adınızdan geldiğini kanıtlayamadı ve reddetti. Şubat 2024'ten beri Gmail'e mail gönderen herkes en az SPF ya da DKIM'i geçmek zorunda; günde 5.000'den fazla mail gönderenler için SPF, DKIM ve DMARC'ın üçü de şart.",
+        "İki metin var. \"sender is unauthenticated\" metni SPF ve DKIM'in ikisinin de geçmediğini söyler; altındaki \"Authentication results\" satırı hangisinin neden geçmediğini gösterir. \"due to domain's DMARC policy\" metni ise alan adınızın DMARC kaydı p=reject (ya da p=quarantine) dediği ve mail DMARC'ı geçemediği için reddedildiğini söyler.",
+        "DMARC'ı geçmek için SPF ya da DKIM'in sadece geçmesi yetmez, From satırındaki alan adınızla hizalı olması da gerekir: Brevo, Mailchimp gibi bir servis kendi alan adıyla imzalıyorsa DMARC yine başarısız olur."
+      ],
+      "what_to_do": "Adresleri silmeyin; sorun sizin alan adı ayarlarınızda. SPF, DKIM ve DMARC'ı düzeltin, sonra tekrar gönderin.",
+      "causes": [
+        "Mail gönderen servis (CRM, pazarlama aracı, yeni sunucu) SPF kaydınızda yok.",
+        "DKIM imzası hiç yok ya da servis kendi alan adıyla imzalıyor (hizalama yok).",
+        "SPF kaydı 10 DNS sorgu sınırını aşıyor ve \"permerror\" veriyor.",
+        "DMARC p=reject ama bütün gönderim kaynakları henüz hazır değil.",
+        "Mail bir yönlendirmeden (forward) geçti: SPF bozuldu, DKIM de yoktu."
+      ],
+      "fix": [
+        {
+          "step": "Sonuç satırını okuyun",
+          "detail": "\"DKIM = did not pass\" ve \"SPF ... = did not pass\" hangisinin eksik olduğunu söyler; köşeli parantezdeki alan adı SPF'in hangi alan adına bakıldığını gösterir."
+        },
+        {
+          "step": "SPF'e servisi ekleyin",
+          "detail": "Gönderim servisinizin include değerini SPF kaydınıza ekleyin; tek bir SPF kaydı olmalı ve 10 sorguyu geçmemeli."
+        },
+        {
+          "step": "DKIM'i kendi alan adınızla açın",
+          "detail": "Servisin panelinden alan adınızı doğrulayın, verdiği DKIM kaydını DNS'e ekleyin. Kendi sunucunuz varsa bir DKIM anahtarı üretin."
+        },
+        {
+          "step": "DMARC'ı adım adım sıkılaştırın",
+          "detail": "p=none ile başlayın, raporlarda bütün kaynaklarınızın geçtiğini görün, sonra quarantine ve reject'e geçin."
+        },
+        {
+          "step": "Kayıtları kontrol edin",
+          "detail": "SPF/DKIM/DMARC kontrolüyle üç kaydı tek seferde test edin; Gmail'in toplu gönderici kurallarına hazır olup olmadığınıza bakın."
+        }
+      ]
+    }
+  },
+  {
+    "code": "550",
+    "enhanced": "5.7.509",
+    "also": [],
+    "kind": "block",
+    "action": "keep",
+    "url": "https://mailvetted.com/bounce-codes/550-5-7-509",
+    "provider_messages": [
+      {
+        "provider": "Microsoft 365 / Outlook",
+        "message": "550 5.7.509 Access denied, sending domain example.com does not pass DMARC verification and has a DMARC policy of reject."
+      }
+    ],
+    "en": {
+      "title": "550 5.7.509: Microsoft DMARC reject error and fix",
+      "summary": "550 5.7.509 is Microsoft rejecting your mail because your domain's DMARC policy is p=reject and the message failed DMARC. How to find the source that isn't passing.",
+      "meaning": [
+        "Your domain's DMARC record says \"reject mail that fails\" (p=reject), and Microsoft (Outlook.com and Microsoft 365) did exactly that: the message didn't carry an SPF or DKIM result aligned with your From domain, so it was rejected.",
+        "For a long time Microsoft treated p=reject like quarantine and put the message in junk; it now honors the policy and rejects the message. So mail that used to \"land in spam\" can now bounce with 5.7.509.",
+        "If you received this bounce, the message really left one of your own systems (spoofed mail bounces to the forger, not to you). DMARC is working as intended; one of your legitimate sources just isn't ready."
+      ],
+      "what_to_do": "Don't delete the address. Find the sending source that fails DMARC and align its SPF/DKIM.",
+      "causes": [
+        "A new sending service (CRM, billing system, help desk) was added without DKIM set up for your domain.",
+        "The service passes SPF for its own domain, not aligned with yours.",
+        "The message changed while passing through a forward or mailing list, breaking the DKIM signature.",
+        "The DKIM key was rotated but the DNS record wasn't updated."
+      ],
+      "fix": [
+        {
+          "step": "Find the source",
+          "detail": "Check the original message headers in the bounce to see which server it left from. DMARC reports (rua) show day by day which IPs are failing."
+        },
+        {
+          "step": "Align DKIM",
+          "detail": "Turn on DKIM signing with your own domain in that service's panel; it's the most robust fix and survives forwarding."
+        },
+        {
+          "step": "Check SPF",
+          "detail": "Are the service's IPs or include in your SPF, and is the record under the 10-lookup limit?"
+        },
+        {
+          "step": "Relax temporarily if needed",
+          "detail": "If a lot of legitimate mail is bouncing, consider dropping to p=quarantine until it's fixed, then go back to reject."
+        }
+      ]
+    },
+    "tr": {
+      "title": "550 5.7.509: Microsoft DMARC reddi (DMARC policy of reject)",
+      "summary": "550 5.7.509, Microsoft'un alan adınızın DMARC politikası p=reject olduğu ve mail DMARC'ı geçemediği için reddettiği hatadır. Hangi kaynağınız geçmiyor, nasıl bulursunuz?",
+      "meaning": [
+        "Alan adınız DMARC kaydında \"geçmeyen maili reddedin\" (p=reject) diyor ve Microsoft (Outlook.com ve Microsoft 365) tam olarak bunu yaptı: mail, From alan adınızla hizalı bir SPF ya da DKIM sonucu taşımadığı için reddedildi.",
+        "Microsoft uzun süre p=reject'i de karantina gibi uygulayıp maili spam klasörüne koyuyordu; artık bu politikaya uyarak maili reddediyor. Yani daha önce \"spam'e düşen\" mailler şimdi 5.7.509 ile geri dönebilir.",
+        "Bu bounce'u aldıysanız mail gerçekten sizin bir sisteminizden çıkmış demektir (sahte mailler bounce'u size değil, sahte gönderene döndürür). Yani DMARC doğru çalışıyor ama meşru bir kaynağınız hazır değil."
+      ],
+      "what_to_do": "Adresi silmeyin. DMARC'ı geçmeyen gönderim kaynağını bulun ve SPF/DKIM'ini hizalayın.",
+      "causes": [
+        "Yeni bir gönderim servisi (CRM, fatura sistemi, destek aracı) eklendi ama DKIM'i kendi alan adınızla kurulmadı.",
+        "Servis SPF'i kendi alan adı için geçiyor, sizinkiyle hizalı değil.",
+        "Mail bir yönlendirme ya da posta listesinden geçerken değişti, DKIM imzası bozuldu.",
+        "DKIM anahtarı değiştirildi ama DNS'teki kayıt güncellenmedi."
+      ],
+      "fix": [
+        {
+          "step": "Kaynağı bulun",
+          "detail": "Bounce'taki orijinal mailin başlığından hangi sunucudan çıktığına bakın. DMARC raporları (rua) hangi IP'lerin geçmediğini gün gün gösterir."
+        },
+        {
+          "step": "DKIM'i hizalayın",
+          "detail": "O servisin panelinden kendi alan adınızla DKIM imzalamayı açın; en sağlam çözüm budur, yönlendirmelerde de korunur."
+        },
+        {
+          "step": "SPF'i kontrol edin",
+          "detail": "Servisin IP'leri ya da include değeri SPF'inizde mi, kayıt 10 sorgu sınırının altında mı?"
+        },
+        {
+          "step": "Gerekirse geçici olarak gevşetin",
+          "detail": "Çok sayıda meşru mail dönüyorsa sorunu çözene kadar p=quarantine'e inmeyi düşünün; sonra tekrar reject'e çıkın."
+        }
+      ]
+    }
+  },
+  {
+    "code": "550",
+    "enhanced": "5.7.515",
+    "also": [],
+    "kind": "block",
+    "action": "keep",
+    "url": "https://mailvetted.com/bounce-codes/550-5-7-515",
+    "provider_messages": [
+      {
+        "provider": "Outlook.com / Hotmail",
+        "message": "550 5.7.515 Access denied, sending domain [example.com] doesn't meet the required authentication level."
+      }
+    ],
+    "en": {
+      "title": "550 5.7.515: Outlook bulk sender authentication error",
+      "summary": "550 5.7.515 is Outlook.com rejecting mail from domains that send more than 5,000 messages a day without meeting its SPF, DKIM and DMARC requirements.",
+      "meaning": [
+        "Since May 2025, Microsoft requires three things from domains sending more than 5,000 messages a day to Outlook.com, Hotmail and Live addresses: SPF must pass, DKIM must pass, and there must be a DMARC record of at least p=none (aligned with SPF or DKIM). Messages that don't meet these are rejected with 5.7.515.",
+        "This code is Microsoft's side of the bulk sender rules Gmail and Yahoo introduced in 2024. The difference: Microsoft applies it to personal Outlook.com addresses; companies' Microsoft 365 mailboxes aren't subject to this rule (they enforce your DMARC policy with 5.7.509 instead)."
+      ],
+      "what_to_do": "Don't delete the addresses. Set up all three of SPF, DKIM and DMARC on your domain and align them.",
+      "causes": [
+        "Your domain has no DMARC record at all.",
+        "There's no DKIM signature, or it's signed with the sending service's domain.",
+        "SPF doesn't include the IP you send from or goes over the 10-lookup limit.",
+        "Your volume recently crossed 5,000 a day and the rules started applying to you."
+      ],
+      "fix": [
+        {
+          "step": "Publish a DMARC record",
+          "detail": "Start with at least v=DMARC1; p=none; rua=...; the reports show which sources pass."
+        },
+        {
+          "step": "Pass both SPF and DKIM",
+          "detail": "Microsoft wants both here; one isn't enough."
+        },
+        {
+          "step": "Check alignment",
+          "detail": "The domain in SPF or DKIM must match the domain in your From line (or be its subdomain)."
+        },
+        {
+          "step": "Mind the other rules",
+          "detail": "Microsoft also expects a working unsubscribe link, a valid From address and a clean list; keep your bounce rate low."
+        }
+      ]
+    },
+    "tr": {
+      "title": "550 5.7.515: Outlook toplu gönderici kimlik hatası",
+      "summary": "550 5.7.515, Outlook.com'un günde 5.000'den fazla mail gönderen alan adlarından istediği SPF, DKIM ve DMARC şartını karşılamayan maili reddettiği hatadır.",
+      "meaning": [
+        "Microsoft, Mayıs 2025'ten beri Outlook.com, Hotmail ve Live adreslerine günde 5.000'den fazla mail gönderen alan adlarından üç şey istiyor: SPF'in geçmesi, DKIM'in geçmesi ve en az p=none olan bir DMARC kaydı (SPF ya da DKIM ile hizalı). Bu şartları karşılamayan mailler 5.7.515 ile reddedilir.",
+        "Bu kod Gmail ve Yahoo'nun 2024'te getirdiği toplu gönderici kurallarının Microsoft tarafıdır. Fark şu: Microsoft kuralı kişisel Outlook.com adreslerine uygular; şirketlerin Microsoft 365 kutuları bu kurala tabi değildir (onlar 5.7.509 ile DMARC politikanızı uygular)."
+      ],
+      "what_to_do": "Adresleri silmeyin. Alan adınızda SPF, DKIM ve DMARC'ın üçünü de kurun ve hizalayın.",
+      "causes": [
+        "Alan adınızın DMARC kaydı hiç yok.",
+        "DKIM imzası yok ya da gönderim servisinin alan adıyla imzalanıyor.",
+        "SPF, gönderdiğiniz IP'yi içermiyor ya da 10 sorgu sınırını aşıyor.",
+        "Hacminiz son zamanlarda 5.000/gün sınırını geçti ve kurallar sizin için devreye girdi."
+      ],
+      "fix": [
+        {
+          "step": "DMARC kaydı yayınlayın",
+          "detail": "En azından v=DMARC1; p=none; rua=... ile başlayın; raporlar hangi kaynakların geçtiğini gösterir."
+        },
+        {
+          "step": "SPF ve DKIM'i ikisini birden geçirin",
+          "detail": "Microsoft burada ikisini de istiyor; sadece biri yetmez."
+        },
+        {
+          "step": "Hizalamayı kontrol edin",
+          "detail": "SPF ya da DKIM'deki alan adı From satırınızdaki alan adıyla aynı (ya da onun alt alan adı) olmalı."
+        },
+        {
+          "step": "Diğer kurallara da bakın",
+          "detail": "Microsoft ayrıca çalışan bir abonelikten çıkış linki, geçerli bir From adresi ve temiz bir liste bekliyor; bounce oranınızı düşük tutun."
+        }
+      ]
+    }
+  },
+  {
+    "code": "552",
+    "enhanced": "5.2.2",
+    "also": [
+      "4.2.2"
+    ],
+    "kind": "soft",
+    "action": "retry",
+    "url": "https://mailvetted.com/bounce-codes/552-5-2-2",
+    "provider_messages": [
+      {
+        "provider": "Gmail (kalıcı)",
+        "message": "552-5.2.2 The email account that you tried to reach is over quota. Please direct the recipient to https://support.google.com/mail/?p=OverQuotaPerm"
+      },
+      {
+        "provider": "Gmail (geçici)",
+        "message": "452-4.2.2 The email account that you tried to reach is over quota. Please direct the recipient to https://support.google.com/mail/?p=OverQuotaTemp"
+      },
+      {
+        "provider": "Microsoft 365",
+        "message": "554 5.2.2 mailbox full; STOREDRV.Deliver.Exception:QuotaExceededException.MapiExceptionShutoffQuotaExceeded"
+      },
+      {
+        "provider": "Dovecot",
+        "message": "552 5.2.2 <name@example.com> Quota exceeded (mailbox for user is full)"
+      }
+    ],
+    "en": {
+      "title": "552 5.2.2: Recipient's mailbox is full (over quota)",
+      "summary": "552 5.2.2 and 452 4.2.2 mean the recipient's mailbox is full. Is it permanent or temporary, how many times to retry, and when to remove the address?",
+      "meaning": [
+        "The recipient's mailbox has hit its quota; there's no room for new mail. The address exists and is correct; the problem is on the recipient's side, not yours.",
+        "Even though the code starts with 5, most sending services treat \"mailbox full\" as a soft bounce: once the person deletes old mail, the mailbox accepts messages again. Gmail returns it two ways: 452 4.2.2 (temporary, your server retries) and 552 5.2.2 (permanent, this message won't be delivered). In Microsoft 365, \"ShutoffQuotaExceeded\" means the mailbox hit its hard cut-off.",
+        "If a mailbox stays full for weeks, its owner usually doesn't use the address anymore. Abandoned mailboxes eventually get closed or turned into spam traps."
+      ],
+      "what_to_do": "Don't delete it right away. Retry on later sends; if it returns \"mailbox full\" three times in a row over 2–3 weeks, remove the address.",
+      "causes": [
+        "The recipient never cleans out their mailbox; the free quota is used up (at Gmail, 15 GB shared with Drive and Photos).",
+        "The address is abandoned: nobody reads it and mail piles up.",
+        "A work mailbox was created with a small quota.",
+        "Large attachments fill the quota in one go."
+      ],
+      "fix": [
+        {
+          "step": "Wait and retry",
+          "detail": "With 4.2.2 your server already queues and retries. With 5.2.2 the address is tried again on your next campaign."
+        },
+        {
+          "step": "Keep a counter",
+          "detail": "How many times in a row has the same address said \"mailbox full\"? Suppress it on the third. Most sending services do this for you."
+        },
+        {
+          "step": "Drop big attachments",
+          "detail": "Link to files instead of attaching them; it saves quota and lowers spam risk."
+        },
+        {
+          "step": "Tell important recipients another way",
+          "detail": "For critical mail like invoices or password resets, let the person know by SMS or phone that their mailbox is full."
+        }
+      ]
+    },
+    "tr": {
+      "title": "552 5.2.2: Alıcının kutusu dolu (mailbox full, over quota)",
+      "summary": "552 5.2.2 ve 452 4.2.2, alıcının kutusunun dolu olduğunu söyler. Kalıcı mı geçici mi, kaç kez denemeli, ne zaman listeden çıkarmalı?",
+      "meaning": [
+        "Alıcının kutusu kotasını doldurmuş; yeni mail için yer yok. Adres vardır ve doğrudur, sorun sizde değil alıcıdadır.",
+        "Kod 5 ile başlasa da çoğu gönderim servisi \"kutu dolu\"yu soft bounce sayar: kişi eski mailleri silerse kutu tekrar mail alır. Gmail bunu iki şekilde döndürür: 452 4.2.2 (geçici, sunucunuz tekrar dener) ve 552 5.2.2 (kalıcı, bu mail teslim edilmeyecek). Microsoft 365'te \"ShutoffQuotaExceeded\" kutunun kesme sınırına ulaştığını gösterir.",
+        "Kutu haftalarca dolu kalıyorsa genelde sahibi o adresi artık kullanmıyordur. Terk edilmiş kutular zamanla kapatılır ya da tuzak adrese dönüşür."
+      ],
+      "what_to_do": "Hemen silmeyin. Sonraki gönderimlerde tekrar deneyin; 2–3 hafta içinde art arda üç kez \"kutu dolu\" dönerse adresi listeden çıkarın.",
+      "causes": [
+        "Alıcı kutusunu boşaltmıyor; ücretsiz kotası doldu (Gmail'de 15 GB Drive ve Fotoğraflar ile ortak).",
+        "Adres terk edilmiş: kimse okumuyor, mailler birikiyor.",
+        "Kurumsal kutu küçük bir kotayla açılmış.",
+        "Büyük ekli mailler kotayı tek seferde dolduruyor."
+      ],
+      "fix": [
+        {
+          "step": "Bekleyip tekrar deneyin",
+          "detail": "4.2.2 geldiyse sunucunuz zaten kuyrukta tutup tekrar dener. 5.2.2 ise bir sonraki kampanyada adres tekrar denenir."
+        },
+        {
+          "step": "Sayacı tutun",
+          "detail": "Aynı adres art arda kaç kez \"kutu dolu\" verdi? Üçüncüde bastırın. Çoğu gönderim servisi bunu kendisi yapar."
+        },
+        {
+          "step": "Büyük ekleri bırakın",
+          "detail": "Dosyaları maile eklemek yerine link verin; hem kotayı hem spam riskini azaltır."
+        },
+        {
+          "step": "Önemli bir alıcıysa başka kanaldan haber verin",
+          "detail": "Fatura, şifre sıfırlama gibi kritik maillerde kişiye SMS ya da telefonla kutusunun dolu olduğunu söyleyin."
+        }
+      ]
+    }
+  },
+  {
+    "code": "554",
+    "enhanced": "5.7.1",
+    "also": [
+      "5.7.0"
+    ],
+    "kind": "block",
+    "action": "keep",
+    "url": "https://mailvetted.com/bounce-codes/554-5-7-1",
+    "provider_messages": [
+      {
+        "provider": "Postfix (Spamhaus)",
+        "message": "554 5.7.1 Service unavailable; Client host [203.0.113.10] blocked using zen.spamhaus.org; https://www.spamhaus.org/query/ip/203.0.113.10"
+      },
+      {
+        "provider": "Barracuda",
+        "message": "554 Service unavailable; Client host [203.0.113.10] blocked using Barracuda Reputation; http://www.barracudanetworks.com/reputation/?pr=1&ip=203.0.113.10"
+      },
+      {
+        "provider": "Yahoo",
+        "message": "553 5.7.1 [BL21] Connections will not be accepted from 203.0.113.10, because the ip is in Spamhaus's list; see https://postmaster.yahooinc.com/error-codes"
+      },
+      {
+        "provider": "Apple iCloud",
+        "message": "554 5.7.1 [CS01] Message rejected due to local policy. Please visit https://support.apple.com/en-us/HT204137"
+      },
+      {
+        "provider": "Proofpoint",
+        "message": "554 Blocked - see https://ipcheck.proofpoint.com/?ip=203.0.113.10"
+      }
+    ],
+    "en": {
+      "title": "554 5.7.1: Your IP is blacklisted (Spamhaus, Barracuda)",
+      "summary": "554 5.7.1 \"Client host blocked using zen.spamhaus.org\" means your sending IP is on a blacklist. Which list, how serious it is, and how to get off it.",
+      "meaning": [
+        "Before accepting your connection, the receiving server looked up your IP address in blacklists (DNSBLs) and found it on one. The message content was never examined; every message from you is rejected the same way.",
+        "The text almost always names the list that blocked you: \"blocked using zen.spamhaus.org\", \"Barracuda Reputation\", Yahoo's [BL21] code (Spamhaus), Proofpoint's ipcheck link. Apple iCloud's [CS01] code also says the message was rejected because of the sending IP's reputation.",
+        "This isn't an address problem. The recipients' addresses are fine; the problem is your sending IP, and your mail to every server that uses the same list is affected.",
+        "Note: not every 554 5.7.1 means a blacklist. If the text names no list and says nothing about \"blocked using\" or reputation (e.g. \"This message does not meet our delivery requirements\"), it's most likely the recipient's own policy rejection, and the steps on the 550 5.7.1 page apply. Still, scan your IP once."
+      ],
+      "what_to_do": "Don't delete the addresses. Get your IP off the blacklist and fix whatever got you listed.",
+      "causes": [
+        "Mail to a spam trap: abandoned addresses on old or purchased lists.",
+        "A compromised account, form or server is sending spam from your IP.",
+        "High bounce and complaint rates.",
+        "Your IP is in a residential or dynamic range (Spamhaus PBL) and you're sending mail directly.",
+        "A shared IP: another sender using the same IP got it listed."
+      ],
+      "fix": [
+        {
+          "step": "See which list you're on",
+          "detail": "Scan your IP with a free blacklist checker; it shows the list name and its removal page."
+        },
+        {
+          "step": "Find the cause first",
+          "detail": "Check your server and accounts (stolen password, open form) and look at the bounce and complaint rates of your recent sends. If the cause continues, you'll be listed again soon."
+        },
+        {
+          "step": "Request removal",
+          "detail": "Spamhaus, Barracuda and Proofpoint have their own removal pages. Some lists, like SpamCop, drop you automatically once the problem stops."
+        },
+        {
+          "step": "Clean your list",
+          "detail": "Verify your list before sending; trap addresses and invalid ones are the most common reason for getting relisted."
+        },
+        {
+          "step": "Monitor continuously",
+          "detail": "Monitor your IPs regularly so you hear the moment you're listed."
+        }
+      ]
+    },
+    "tr": {
+      "title": "554 5.7.1: IP'niz kara listede (Spamhaus, Barracuda)",
+      "summary": "554 5.7.1 \"Client host blocked using zen.spamhaus.org\" gönderim IP'nizin bir kara listede olduğunu söyler. Hangi liste, ne kadar ciddi, nasıl çıkılır?",
+      "meaning": [
+        "Alıcı sunucu bağlantınızı kabul etmeden önce IP adresinizi kara listelere (DNSBL) sordu ve listelerden birinde buldu. Mail içeriğine hiç bakılmadı; sizden gelen her mail aynı şekilde reddedilir.",
+        "Metin hangi listenin sizi engellediğini neredeyse her zaman söyler: \"blocked using zen.spamhaus.org\", \"Barracuda Reputation\", Yahoo'nun [BL21] kodu (Spamhaus), Proofpoint'in ipcheck linki. Apple iCloud'un [CS01] kodu da gönderen IP'nin itibarı yüzünden reddedildiğini söyler.",
+        "Bu bir adres sorunu değildir. Alıcıların adresleri sağlamdır; sorun gönderim IP'nizdedir ve aynı listeyi kullanan bütün sunuculara gönderimleriniz etkilenir.",
+        "Dikkat: her 554 5.7.1 kara liste demek değildir. Metinde bir liste adı, \"blocked using\" ya da itibar sözü yoksa (ör. \"This message does not meet our delivery requirements\") büyük ihtimalle alıcının kendi politika reddidir; 550 5.7.1 sayfasındaki adımlar geçerlidir. Yine de IP'nizi bir kez tarayın."
+      ],
+      "what_to_do": "Adresleri silmeyin. IP'nizi kara listeden çıkarın ve listeye girmenize yol açan sebebi giderin.",
+      "causes": [
+        "Spam tuzağına mail: eski ya da satın alınmış listelerde terk edilmiş adresler.",
+        "Ele geçirilmiş bir hesap, form ya da sunucu sizin IP'nizden spam gönderiyor.",
+        "Yüksek bounce ve şikâyet oranı.",
+        "IP'niz ev ya da dinamik IP bloğunda (Spamhaus PBL) ve doğrudan mail göndermeye çalışıyorsunuz.",
+        "Paylaşımlı IP: aynı IP'yi kullanan başka bir gönderici listeye girdi."
+      ],
+      "fix": [
+        {
+          "step": "Hangi listede olduğunuzu görün",
+          "detail": "Ücretsiz kara liste kontrolüyle IP'nizi tarayın; listenin adı ve kaldırma sayfası çıkar."
+        },
+        {
+          "step": "Önce sebebi bulun",
+          "detail": "Sunucunuzu ve hesaplarınızı kontrol edin (ele geçirilmiş şifre, açık form), son gönderimlerinizin bounce ve şikâyet oranına bakın. Sebep sürerse kısa sürede yeniden listelenirsiniz."
+        },
+        {
+          "step": "Kaldırma talebi açın",
+          "detail": "Spamhaus, Barracuda ve Proofpoint'in kendi kaldırma sayfaları var. SpamCop gibi bazı listeler sorun bitince kendiliğinden düşer."
+        },
+        {
+          "step": "Listenizi temizleyin",
+          "detail": "Göndermeden önce listenizi doğrulayın; tuzak adresler ve geçersizler yeniden listelenmenin en sık sebebidir."
+        },
+        {
+          "step": "Sürekli izleyin",
+          "detail": "Listeye girdiğiniz anda haber almak için IP'lerinizi düzenli olarak izleyin."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,305 @@
+{
+  "source": [
+    "RFC 3463",
+    "RFC 5321",
+    "RFC 4954",
+    "RFC 7372",
+    "RFC 7505"
+  ],
+  "class": {
+    "2": {
+      "en": "Success: the message was delivered.",
+      "tr": "Başarılı: mail teslim edildi."
+    },
+    "4": {
+      "en": "Temporary failure: your server keeps the message and retries (soft bounce).",
+      "tr": "Geçici hata: sunucunuz maili tutar ve tekrar dener (soft bounce)."
+    },
+    "5": {
+      "en": "Permanent failure: sending again the same way won't work (hard bounce or rejection).",
+      "tr": "Kalıcı hata: aynı şekilde tekrar göndermek işe yaramaz (hard bounce ya da ret)."
+    }
+  },
+  "subject": {
+    "0": {
+      "en": "Other or undefined",
+      "tr": "Belirsiz / diğer"
+    },
+    "1": {
+      "en": "Addressing: a problem with the recipient or sender address",
+      "tr": "Adres: alıcı ya da gönderen adresinde sorun"
+    },
+    "2": {
+      "en": "Mailbox: a problem with the recipient's mailbox",
+      "tr": "Kutu: alıcının posta kutusunda sorun"
+    },
+    "3": {
+      "en": "Mail system: a problem with the receiving server",
+      "tr": "Mail sistemi: alıcı sunucuda sorun"
+    },
+    "4": {
+      "en": "Network and routing: the server couldn't be reached",
+      "tr": "Ağ ve yönlendirme: sunucuya ulaşılamadı"
+    },
+    "5": {
+      "en": "Protocol: a problem in the SMTP conversation",
+      "tr": "Protokol: SMTP konuşmasında sorun"
+    },
+    "6": {
+      "en": "Content: the message format or an attachment",
+      "tr": "İçerik: mailin biçimi ya da eki"
+    },
+    "7": {
+      "en": "Security or policy: the sender was rejected",
+      "tr": "Güvenlik ve politika: gönderen reddedildi"
+    }
+  },
+  "detail": {
+    "1.1": {
+      "en": "Bad destination mailbox address",
+      "tr": "Alıcı kutusu yok"
+    },
+    "1.2": {
+      "en": "Bad destination system address",
+      "tr": "Alıcı alan adı / sistem bulunamadı"
+    },
+    "1.3": {
+      "en": "Bad destination mailbox address syntax",
+      "tr": "Alıcı adresinin yazımı hatalı"
+    },
+    "1.4": {
+      "en": "Destination mailbox address ambiguous",
+      "tr": "Alıcı adresi belirsiz (birden fazla eşleşme)"
+    },
+    "1.6": {
+      "en": "Destination mailbox has moved, no forwarding address",
+      "tr": "Kutu taşınmış, yönlendirme yok"
+    },
+    "1.7": {
+      "en": "Bad sender's mailbox address syntax",
+      "tr": "Gönderen adresinin yazımı hatalı"
+    },
+    "1.8": {
+      "en": "Bad sender's system address",
+      "tr": "Gönderen alan adı geçersiz"
+    },
+    "1.10": {
+      "en": "Recipient address has null MX",
+      "tr": "Alıcı alan adı mail almıyor (null MX)"
+    },
+    "2.0": {
+      "en": "Other or undefined mailbox status",
+      "tr": "Kutuda belirsiz sorun"
+    },
+    "2.1": {
+      "en": "Mailbox disabled, not accepting messages",
+      "tr": "Kutu devre dışı"
+    },
+    "2.2": {
+      "en": "Mailbox full",
+      "tr": "Kutu dolu"
+    },
+    "2.3": {
+      "en": "Message length exceeds administrative limit",
+      "tr": "Mail boyutu kutunun sınırını aşıyor"
+    },
+    "2.4": {
+      "en": "Mailing list expansion problem",
+      "tr": "Posta listesi genişletme sorunu"
+    },
+    "3.0": {
+      "en": "Other or undefined mail system status",
+      "tr": "Alıcı sunucuda belirsiz sorun"
+    },
+    "3.1": {
+      "en": "Mail system full",
+      "tr": "Alıcı sunucunun diski dolu"
+    },
+    "3.2": {
+      "en": "System not accepting network messages",
+      "tr": "Sunucu şu an mail kabul etmiyor"
+    },
+    "3.4": {
+      "en": "Message too big for system",
+      "tr": "Mail, sistem için çok büyük"
+    },
+    "3.5": {
+      "en": "System incorrectly configured",
+      "tr": "Sunucu yanlış yapılandırılmış"
+    },
+    "4.0": {
+      "en": "Other or undefined network or routing status",
+      "tr": "Ağ ya da yönlendirmede belirsiz sorun"
+    },
+    "4.1": {
+      "en": "No answer from host",
+      "tr": "Sunucu cevap vermedi"
+    },
+    "4.2": {
+      "en": "Bad connection",
+      "tr": "Bağlantı koptu"
+    },
+    "4.3": {
+      "en": "Directory server failure",
+      "tr": "DNS / dizin sunucusu hatası"
+    },
+    "4.4": {
+      "en": "Unable to route",
+      "tr": "Yönlendirilemedi (alan adı ya da MX yok)"
+    },
+    "4.5": {
+      "en": "Mail system congestion",
+      "tr": "Sunucu yoğun"
+    },
+    "4.6": {
+      "en": "Routing loop detected",
+      "tr": "Yönlendirme döngüsü"
+    },
+    "4.7": {
+      "en": "Delivery time expired",
+      "tr": "Teslim süresi doldu"
+    },
+    "5.0": {
+      "en": "Other or undefined protocol status",
+      "tr": "Protokolde belirsiz sorun"
+    },
+    "5.1": {
+      "en": "Invalid command",
+      "tr": "Geçersiz komut"
+    },
+    "5.2": {
+      "en": "Syntax error",
+      "tr": "Söz dizimi hatası"
+    },
+    "5.3": {
+      "en": "Too many recipients",
+      "tr": "Çok fazla alıcı"
+    },
+    "5.4": {
+      "en": "Invalid command arguments",
+      "tr": "Geçersiz komut parametresi"
+    },
+    "6.0": {
+      "en": "Other or undefined media error",
+      "tr": "İçerikte belirsiz sorun"
+    },
+    "6.1": {
+      "en": "Media not supported",
+      "tr": "İçerik türü desteklenmiyor"
+    },
+    "7.0": {
+      "en": "Other or undefined security status",
+      "tr": "Güvenlik ya da politikada belirsiz sorun"
+    },
+    "7.1": {
+      "en": "Delivery not authorized, message refused",
+      "tr": "Teslim izni yok, mail reddedildi"
+    },
+    "7.2": {
+      "en": "Mailing list expansion prohibited",
+      "tr": "Posta listesine gönderim yasak"
+    },
+    "7.7": {
+      "en": "Message integrity failure",
+      "tr": "Mail bütünlüğü bozuk"
+    },
+    "7.8": {
+      "en": "Authentication credentials invalid",
+      "tr": "Giriş bilgileri geçersiz (SMTP AUTH)"
+    },
+    "7.9": {
+      "en": "Authentication mechanism is too weak",
+      "tr": "Giriş yöntemi çok zayıf"
+    },
+    "7.20": {
+      "en": "No passing DKIM signature found",
+      "tr": "Geçerli DKIM imzası yok"
+    },
+    "7.21": {
+      "en": "No acceptable DKIM signature found",
+      "tr": "Kabul edilebilir DKIM imzası yok"
+    },
+    "7.22": {
+      "en": "No valid author-matched DKIM signature found",
+      "tr": "Gönderen alan adıyla eşleşen geçerli DKIM yok"
+    },
+    "7.23": {
+      "en": "SPF validation failed",
+      "tr": "SPF doğrulaması başarısız"
+    },
+    "7.24": {
+      "en": "SPF validation error",
+      "tr": "SPF doğrulamasında hata"
+    },
+    "7.25": {
+      "en": "Reverse DNS validation failed",
+      "tr": "Ters DNS (PTR) doğrulaması başarısız"
+    },
+    "7.26": {
+      "en": "Multiple authentication checks failed",
+      "tr": "Birden fazla kimlik doğrulama başarısız"
+    },
+    "7.27": {
+      "en": "Sender address has null MX",
+      "tr": "Gönderen alan adı mail almıyor (null MX)"
+    }
+  },
+  "basic_reply": {
+    "421": {
+      "en": "Service not available, closing the connection (temporary).",
+      "tr": "Sunucu şu an hizmet veremiyor, bağlantıyı kapatıyor (geçici)."
+    },
+    "450": {
+      "en": "Mailbox temporarily unavailable (busy or greylisted).",
+      "tr": "Kutu şu an kullanılamıyor (geçici; meşgul ya da gri liste)."
+    },
+    "451": {
+      "en": "Local error in processing; it will be retried.",
+      "tr": "Sunucuda geçici bir işlem hatası; tekrar denenir."
+    },
+    "452": {
+      "en": "Insufficient storage (temporary).",
+      "tr": "Sunucuda ya da kutuda yer yok (geçici)."
+    },
+    "500": {
+      "en": "Command not recognized.",
+      "tr": "Komut anlaşılmadı."
+    },
+    "501": {
+      "en": "Syntax error in parameters.",
+      "tr": "Komutun parametresi hatalı."
+    },
+    "502": {
+      "en": "Command not implemented.",
+      "tr": "Komut desteklenmiyor."
+    },
+    "503": {
+      "en": "Bad sequence of commands.",
+      "tr": "Komutlar yanlış sırada."
+    },
+    "550": {
+      "en": "Requested action not taken: mailbox unavailable or not allowed by policy.",
+      "tr": "İstek reddedildi: kutu yok ya da politika gereği izin yok."
+    },
+    "551": {
+      "en": "User not local.",
+      "tr": "Kullanıcı bu sunucuda değil."
+    },
+    "552": {
+      "en": "Exceeded storage allocation.",
+      "tr": "Kutunun ya da sunucunun sınırı aşıldı."
+    },
+    "553": {
+      "en": "Mailbox name not allowed.",
+      "tr": "Adres kabul edilmedi (biçim ya da politika)."
+    },
+    "554": {
+      "en": "Transaction failed (often policy or a blacklist).",
+      "tr": "İşlem başarısız (çoğunlukla politika ya da kara liste)."
+    },
+    "556": {
+      "en": "Domain does not accept mail.",
+      "tr": "Alan adı mail kabul etmiyor."
+    }
+  }
+}
