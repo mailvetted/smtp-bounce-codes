@@ -1,0 +1,52 @@
+# Pulls the latest data from mailvetted.com once a day and commits it when something changed.
+name: Update data
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download
+        id: dl
+        run: |
+          set -euo pipefail
+          mkdir -p data .tmp
+          for f in smtp-bounce-codes.json enhanced-status-codes.json bounce-signatures.json; do
+            if ! curl -fsSL --retry 3 --retry-delay 10 --max-time 60 \
+                 -H "User-Agent: github.com/${GITHUB_REPOSITORY}" \
+                 "https://mailvetted.com/open-data/$f" -o ".tmp/$f"; then
+              echo "::warning ::Could not download $f; keeping the current copy."
+              echo "skip=1" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+          python3 scripts/validate.py .tmp
+          mv .tmp/* data/
+          rmdir .tmp
+
+      - name: Commit
+        if: steps.dl.outputs.skip != '1'
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "mailvetted-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update data $(date -u +%Y-%m-%d)"
+          git push
